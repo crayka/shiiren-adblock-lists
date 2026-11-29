@@ -5,11 +5,11 @@
 ! ---- source: EasyPrivacy (https://easylist.to/easylist/easyprivacy.txt) ----
 
 [Adblock Plus 1.1]
-! Version: 202611291242
+! Version: 202611292223
 ! Title: EasyPrivacy
-! Last modified: 29 Nov 2026 12:42 UTC
+! Last modified: 29 Nov 2026 22:23 UTC
 ! Expires: 4 days (update frequency)
-! Commit: b6eab21f03705d62d9a2482f9dc2f251ba06238b
+! Commit: a8943e55c68874d5ecee020658842ef466e06002
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -56940,6 +56940,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 @@||maxmind.com^*/geoip2.js$domain=bandai-hobby.net|boostedboards.com|donorschoose.org|driftinnovation.com|fallout4.com|ibanez.com|instamed.com|metronews.ca|mtv.com.lb|runningheroes.com|tama.com|teslamotors.com
 @@||mbe.modelica.university/_next/static/*/pages/pageview.js$~third-party
 @@||mclo.gs/js/logview.js$~third-party
+@@||meowwolf.com/cdn-cgi/zaraz/s.js$script,~third-party
 @@||metrics.bangbros.com/tk.js$~third-party
 @@||mixpanel.com/public/$subdocument,domain=iframely.net
 @@||mlbstatic.com/mlb.com/adobe-analytics/$script,domain=mlb.com
