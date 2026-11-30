@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-11-29T22:31:00.566Z",
+  "generatedAt": "2026-11-30T06:42:04.272Z",
   "catalogUrl": "https://raw.githubusercontent.com/brave/adblock-resources/master/filter_lists/list_catalog.json",
   "lists": [
     {
       "uuid": "default",
       "title": "Brave Default Adblock Filters",
       "file": "default.txt",
-      "sha256": "e1483cb9c7b398f168f50454630eb80098e8f81c8aa97f7add6251ba2b9fddbf",
-      "bytes": 5406067,
+      "sha256": "ede065bd7000791795e123b45bc1848d50e282dad53f4b560595d6aae7806915",
+      "bytes": 5378244,
       "sourceCount": 22
     },
     {
       "uuid": "4D715457-307C-4383-8873-73A2FD263F71",
       "title": "Brave Default Privacy Filters",
       "file": "brave-default-privacy-filters.txt",
-      "sha256": "d0526e4e056b6f7ce9a0239da631c11d7c34661f34c8087aaaffa4e24c036967",
-      "bytes": 1711985,
+      "sha256": "a74456f057c32ce34db78391c36065f77dab70e4609a3496bfaa4610d55b1b91",
+      "bytes": 1712003,
       "sourceCount": 2
     },
     {
       "uuid": "9F38E77A-64AA-4C5F-AF37-727CAE1266FF",
       "title": "Brave IOS-Specific Filters",
       "file": "brave-ios-specific-filters.txt",
-      "sha256": "47003db73bb054fc533c68393bf561dc8a6f32c35f908609a965b3b5a515612d",
-      "bytes": 98756,
+      "sha256": "4553610550113f8daa117d1adab5eb6c49adddba56d26f93d2dae8693c9cc5ae",
+      "bytes": 98926,
       "sourceCount": 1
     },
     {
@@ -38,8 +38,8 @@
       "uuid": "AC023D22-AE88-4060-A978-4FEEEC4221693",
       "title": "Cookie notice blocker",
       "file": "cookie-notice-blocker.txt",
-      "sha256": "91d6f83d736c55f4d00642c7dc3a8b0781b50fdc775bf75a67662a3550a3676d",
-      "bytes": 1624963,
+      "sha256": "3967575012cae0b47c78d5e61a0bfdf132d768ea697aa0977d945a74abc02db3",
+      "bytes": 1625088,
       "sourceCount": 3
     },
     {

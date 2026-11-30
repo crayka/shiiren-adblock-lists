@@ -5,11 +5,11 @@
 ! ---- source: EasyPrivacy (https://easylist.to/easylist/easyprivacy.txt) ----
 
 [Adblock Plus 1.1]
-! Version: 202611292223
+! Version: 202611300634
 ! Title: EasyPrivacy
-! Last modified: 29 Nov 2026 22:23 UTC
+! Last modified: 30 Nov 2026 06:34 UTC
 ! Expires: 4 days (update frequency)
-! Commit: a8943e55c68874d5ecee020658842ef466e06002
+! Commit: 8c81793494bfd019ebe730a5c777395d5681f775
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -17587,6 +17587,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||support.github.com/session/event
 ||support.github.com/session/user
 ||support.google.com/apis/logjourney
+||support.roku.com/api/1.0/uma
 ||svcs.ebay.com/ufeservice/v1/metrics
 ||swarm.video/stats/
 ||swasc.homedepot.com^$ping
@@ -61124,10 +61125,10 @@ fcportables.com,filecatchers.com##+js(nostif, [native code])
 ||suikora.com/api/views
 
 ! https://github.com/uBlockOrigin/uAssets/pull/35531
-||9news.com/*/*/*/db/*/*/*/*?v=*-*-*-*-$1p
+||9news.com/*?v=*-*-*-*-$1p,script
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35587
-||kiiitv.com/*/*/*/*/*/*/*?v=*-*-*-*-$1p
+||kiiitv.com/*?v=*-*-*-*-$1p,script
 
 ! https://github.com/uBlockOrigin/uAssets/issues/34743
 ||analytics.aryplus.tv^
