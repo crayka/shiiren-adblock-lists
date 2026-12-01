@@ -5,11 +5,11 @@
 ! ---- source: EasyPrivacy (https://easylist.to/easylist/easyprivacy.txt) ----
 
 [Adblock Plus 1.1]
-! Version: 202611302045
+! Version: 202612011434
 ! Title: EasyPrivacy
-! Last modified: 30 Nov 2026 20:45 UTC
+! Last modified: 01 Dec 2026 14:34 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 2d6316809b1d5cf8279e1a6e92c09c4628c90083
+! Commit: d40d61103e3e23ccfb425dce68385b97e4d514f3
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -11425,6 +11425,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.dfsdk.com^
 ||cdn.drda.io/scripts/analytics/
 ||cdn.fonts.net/t/1.css?
+||cdn.gff.network/rum.js
 ||cdn.lr-hv-in.com/logger.min.js
 ||cdn.ltba.io^
 ||cdn.one.store/xdomain_cookie.html
@@ -17792,6 +17793,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||tracking.shopstyle.com^
 ||tracking.unrealengine.com^
 ||tracking.wallapop.com^
+||tracking.wellhub.com^
 ||trackr.vivenu.com^
 ||tradingview-widget.com/static/bundles/embed/snowplow-embed-widget-tracker.$script
 ||tradingview.com/ping
@@ -54595,6 +54597,8 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||ens.tagblatt.ch^
 ||epimetheus.navigator.web.de^
 ||epochtimes.de/epoch-mp/epoch_mp.min.js
+||erizun.suedostschweiz.ch/e/
+||erizun.suedostschweiz.ch/i/
 ||eum.instana.rewe-group.com^
 ||event-collector.prd.data.s.joyn.de^
 ||events.limango.com^
@@ -61113,7 +61117,7 @@ tiktok.com##+js(set-local-storage-item, /__tea_cache_events_.*/, $remove$)
 /prod/pni/fp.min.js?
 
 ! https://github.com/uBlockOrigin/uAssets/issues/34843
-fcportables.com,filecatchers.com##+js(rmnt, script, "'00000'")
+fcportables.com,filecatchers.com##+js(rmnt, script, '\x)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35405
 ||suikora.com/api/views
