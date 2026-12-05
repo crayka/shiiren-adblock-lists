@@ -5,11 +5,11 @@
 ! ---- source: EasyPrivacy (https://easylist.to/easylist/easyprivacy.txt) ----
 
 [Adblock Plus 1.1]
-! Version: 202612050620
+! Version: 202612051642
 ! Title: EasyPrivacy
-! Last modified: 05 Dec 2026 06:20 UTC
+! Last modified: 05 Dec 2026 16:42 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 251497262f6ec194d42407f9ed9783d0e7d2c8e8
+! Commit: c91cfaa1d4bdaf236d8139121b300b572ec3bc70
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -70,6 +70,7 @@
 .jp/pv?
 .jp/static/js/track.js
 .js?analyticsCommon=
+.js?id=GTM-
 .net/l.gif?
 .no/app/aas/a
 .outbound-links.file-downloads.js
@@ -4532,6 +4533,7 @@ omni.soundestlink.com$image
 ||ccgateway.net^$third-party
 ||ccscserver.com^$third-party
 ||cdn-net.com^$third-party
+||cdnaffs.com^$third-party
 ||cdnlibjs.com^$third-party
 ||cdnmaster.com^$third-party
 ||cdnopw.com^$third-party
@@ -7449,6 +7451,7 @@ omni.soundestlink.com$image
 ||dandyglow.com^
 ||dapperdiscussion.com^
 ||darkartsyoga.com^
+||darklinear.net^
 ||darngavel.com^
 ||dashingdrop.com^
 ||dataconsumed.com^
@@ -7538,6 +7541,7 @@ omni.soundestlink.com$image
 ||dotshellmain.com^
 ||doubtdrawer.com^
 ||dq95d35.com^
+||dragcal.com^
 ||dragonbats.com^
 ||dragontamer.net^
 ||drainpaste.com^
@@ -11236,6 +11240,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||assets.apollo.io/micro/website-tracker/
 ||assets.hearstapps.com/commerce/release/affiliate-bundle.
 ||assets.jimstatic.com/at.js
+||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.minutemediacdn.com/mm-cwv-tracker/
 ||assets.moneymade.io/js/fp.min.js
 ||assets.sprocket.bz/trackers/
@@ -16247,11 +16252,13 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||d401.dollartree.com^
 ||d712.theinformation.com^
 ||dabu.askmediagroup.com^
+||dailybreeze.com/script.js
 ||dailydevstatus.com/embed/script.js
 ||dailymail.co.uk/geo/
 ||dailymail.co.uk/rta2/
 ||dailymail.com/zephr/features
 ||dailymotion.com/logger/
+||dailynews.com/script.js
 ||dap.digitalgov.gov/Universal-Federated-Analytics-Min.js
 ||dap.hindustantimes.com^
 ||darkreader.org/elements/statistics.js
@@ -16347,6 +16354,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||e.used.ca/event
 ||e2ma.net/track/
 ||ea.epochbase.com^
+||eastbaytimes.com/script.js
 ||ebay.com/4xvLYt8n2y2Icbf2jCP_k_JP/
 ||ebay.com/delstats/
 ||ebay.com^*/customer_image_service?
@@ -16889,6 +16897,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||lyngsat.com/system/loadclick.js
 ||m.facebook.com/ajax/weblite_resources_timing_logging/
 ||m365.cloud.microsoft/events
+||m869.presstelegram.com/script.js
 ||ma.gamersnexus.net^
 ||ma.redhat.com^
 ||macys.com/tag_path/
@@ -16936,6 +16945,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||mentimeter.com/performance-metrics
 ||mercdn.net/assets/scripts/raphaelp
 ||mercedes-benz.com/datadog-
+||mercurynews.com/script.js
 ||merriam-webster.com/lapi/v1/mwol-search/stats/lookup
 ||messari.io/js/wutangtrack.js
 ||messenger.com/ajax/bnzai?
@@ -17135,6 +17145,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||pappagallu.onefootball.com^
 ||pardot.com/pd.js
 ||partsgeek.com/sspgt/
+||pasadenastarnews.com/script.js
 ||patient.info/a31h/
 ||pay4fans.com/api/analytics
 ||paypal.com/credit-presentment/log
@@ -17228,6 +17239,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||prairiedog.hashnode.com^
 ||pravda.com.ua/counter/
 ||prescouter.com/pd.js
+||pressenterprise.com/script.js
 ||priceline.com/pws/v1/ace/impression/
 ||priceline.com/svcs/mkt/tag/
 ||princetonreview.com/logging/
@@ -17315,6 +17327,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||redditstatic.com/shreddit/sentry-
 ||redfin.com/rift?
 ||redgifs.com/v2/metrics/
+||redlandsdailyfacts.com/script.js
 ||reelgood.com/v3.0/checkip
 ||rei.com/customer-analytics-attributes/
 ||reichelt.com/setsid.php?
@@ -17383,7 +17396,9 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sa.uswitch.com^
 ||saa.insideedition.com^
 ||samsung.com/us/web/internal/logger
+||sandiegouniontribune.com/script.js
 ||sapi.tremendous.com^
+||sbsun.com/script.js
 ||scholar.google.com^$ping
 ||sciencechannel.com/events/
 ||scloud.online/stat/
@@ -17421,6 +17436,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sf-syn.com/conversion_outbound_tracker$subdocument,domain=sourceforge.net
 ||sfchronicle.com/api/client-logs
 ||sfgate.com/api/client-logs
+||sgvtribune.com/script.js
 ||share.9cdn.net/share/short_cache/js/tracking/$domain=nine.com.au
 ||sharechat.com/event-tracking-service/
 ||sharesies.com/v1/identify
@@ -18030,6 +18046,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||wheregoes.com/api/event
 ||whispersinthecorridors.in/public/js/analytics.js
 ||whistleout.com.au/track
+||whittierdailynews.com/script.js
 ||wikihow.com/x/collect?
 ||wikily.gg/api/event
 ||wikimonde.com/matom.js
