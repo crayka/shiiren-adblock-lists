@@ -5,11 +5,11 @@
 ! ---- source: EasyPrivacy (https://easylist.to/easylist/easyprivacy.txt) ----
 
 [Adblock Plus 1.1]
-! Version: 202612060126
+! Version: 202612061252
 ! Title: EasyPrivacy
-! Last modified: 06 Dec 2026 01:26 UTC
+! Last modified: 06 Dec 2026 12:52 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 69124906426b79e1e1bde633d5e812e74a8fc030
+! Commit: 354cf5dcd8e27f595f749b91206fc902dfff0f16
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -882,6 +882,7 @@
 /dynamic.ziftsolutions.com/*
 /DynamicAnalytics.js
 /dynamicyield/*
+/dynatrace.js
 /dynaTraceMonitor?
 /e.gif?
 /e?k=*&v=$image
@@ -17446,6 +17447,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sharesies.com/v1/track
 ||shavetape.cash/stat/
 ||shazam.com/services/metrics/
+||sheets.works/api/track
 ||shemale.com/api/metrics
 ||sherlock-events-sampler.ebay.com^
 ||shipfa.st/js/script.js
