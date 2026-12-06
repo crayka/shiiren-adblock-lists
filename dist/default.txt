@@ -17364,7 +17364,7 @@ pinterest.com##+js(json-edit, ..data.*[?.recommendation_reason.reason=="PROMOTED
 pinterest.com##+js(json-edit, ..data.*[?..is_first_party_ad_personalization_enabled])
 pinterest.com##+js(edit-inbound-object, Object.defineProperty, 2, .value.*[?.is_promoted==true])
 ! https://www.reddit.com/r/uBlockOrigin/comments/1cnhfyd/ublock_detected_on_pinterest_today_firefox/
-@@*$ghide,domain=pinterest.*
+@@||pinterest.com^$ghide
 
 ! https://github.com/uBlockOrigin/uAssets/issues/10848
 distrowatch.org##[href*="3cx"]:upward(tbody)
@@ -36434,6 +36434,8 @@ wasmarcade.com##+js(nowoif, _blank)
 
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247507
 ||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect=noop.js:10,domain=zeta-ai.io
+||securepubads.g.doubleclick.net/pagead/managed/js/gpt/m*/pubads_impl.js$script,redirect=noop.js,domain=zeta-ai.io
+zeta-ai.io##+js(set, googletag._loaded_, true)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35479
 imgtag.co.kr##+js(nosiif, adsbygoogle)
@@ -54979,23 +54981,14 @@ ligainsider.de##+js(nostif, /unknown|BLOCKED/i)
 iplookup.flagfox.net##.adsbygoogle
 
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245961
-tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*##+js(no-fetch-if, /\?abg=|adsbygoogle|tpc\.googlesyndication\.com|doubleclick\.net|googleadservices\.com/)
 ||connect.facebook.net/*/fbevents.js$script,redirect=noop.js,domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info
 ||googleadservices.com/pagead/conversion.js$script,redirect=noop.js,domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info
 
-! https://github.com/AdguardTeam/AdguardFilters/commit/7520124db2eaae69b2d0de4eb8111bc15fbd4193
-||city.yubari.lg.jp/uploaded/banner/$badfilter
-
-! https://github.com/AdguardTeam/AdguardFilters/issues/245421
-socialxup.com##^responseheader(location)
-socialxup.com##a[data-track="related_click"]:not(:has(> div[class="flex flex-col items-center text-center"] > img[src^="/avatar/"][src$=".png"][height="48"][width="48"][style="color: transparent;"] + p + p[class="text-xs text-gray-500 truncate w-full"] + p[class="text-xs text-blue-600 mt-1"]:has-text(/^\d+(,\d+)* フォロワー$/)))
-socialxup.com##a[data-track="home_popular_tweet_profile_click"]:not(:has-text(/^@[0-9A-Z_a-z]+$/)):not(:has(> img:only-child))
-socialxup.com#@#a[href^="/"]:not([data-track], :has(> img[src^="/avatar/"])):matches-attr("href"="/^\/(?=[A-Z_a-z]*[0-9])[0-9A-Z_a-z]+$/"):not(:contains(/注目|達成|凍結|増加|減少|フォロワー/))
-socialxup.com##.promo-card
-socialxup.com#@#+js(aeld, click, /\[native code\]|^\s*e\s*=>\s*.+\(\s*e\s*\)\s*$/)
-
 ! https://github.com/uBlockOrigin/uAssets/issues/25273#issuecomment-6821014851
 ||api.community.fox.com/*/metrics$badfilter
+
+! https://github.com/AdguardTeam/AdguardFilters/commit/54fc8a5322648887653b2ae3bac40d4262d6cfd9
+momon-ga.com#@#.pop--excl:has(div[id*="_ad"])
 
 ! ---- source: uBlock Origin filters - link shortners (https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/ubo-link-shorteners.txt) ----
 
@@ -56972,11 +56965,11 @@ $script,1p,replace=/^[\s\S]+?(?=\/\*! jQuery v[^\n]*\n!function\([^)]*\)\{"use s
 ! ---- source: EasyList (https://easylist.to/easylist/easylist.txt) ----
 
 [Adblock Plus 2.0]
-! Version: 202612051632
+! Version: 202612060115
 ! Title: EasyList
-! Last modified: 05 Dec 2026 16:32 UTC
+! Last modified: 06 Dec 2026 01:15 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 90bc6ff665e7f7ca2bf364a69751f76652c6be9b
+! Commit: 11345df449148646e8e07fe542e912ca6da4e1b1
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -57171,7 +57164,6 @@ $script,1p,replace=/^[\s\S]+?(?=\/\*! jQuery v[^\n]*\n!function\([^)]*\)\{"use s
 /ads/acctid=
 /ads/banners/*$image
 /ads/cbr.js$script
-/ads/custom_ads.js$script
 /ads/footer.$~xmlhttprequest
 /ads/get-ads-by-zones/?zones%
 /ads/image/*$image
@@ -63053,7 +63045,6 @@ _800x80_
 ##.ad-banner-2
 ##.ad-banner-250x600
 ##.ad-banner-300
-##.ad-banner-300x250
 ##.ad-banner-5
 ##.ad-banner-6
 ##.ad-banner-728x90
@@ -66600,7 +66591,6 @@ _800x80_
 ##.advertisement-300
 ##.advertisement-300x250
 ##.advertisement-background
-##.advertisement-banner
 ##.advertisement-block
 ##.advertisement-bottom
 ##.advertisement-box
@@ -72737,6 +72727,7 @@ browsershots.org#@#.advert_area
 ||2759c90491.com^
 ||27aa17ec94.com^
 ||27bad22e4a.com^
+||27c5hkn9lmv5umxlroxmyp5uw6.cfd^
 ||27igqr8b.de^
 ||2837e2d3e4.com^
 ||28a0578796.com^
@@ -73300,6 +73291,7 @@ browsershots.org#@#.advert_area
 ||7136e19c50.com^
 ||7142f2be39.com^
 ||71b2d37f74.com^
+||71c6af0052.com^
 ||71df446534.com^
 ||71exz52wqntpxbixh2t85k.rest^
 ||7246ae5b07.com^
@@ -73569,6 +73561,7 @@ browsershots.org#@#.advert_area
 ||9l5ss9l.de^
 ||9lwl6rsk.xyz^
 ||9pltwnhrrcp5ixu.rest^
+||9pmxhcifexr2xruhzi52zt.cfd^
 ||9pub.io^
 ||9s4l9nik.de^
 ||9t5.me^
@@ -73904,6 +73897,7 @@ browsershots.org#@#.advert_area
 ||acictsjxqbsob.website^
 ||acidcostunnatural.com^
 ||acidickoussin.cfd^
+||acinousidleset.com^
 ||acirslblqcjqv.space^
 ||ackcdn.net^
 ||ackdewsntmybn.online^
@@ -74141,6 +74135,7 @@ browsershots.org#@#.advert_area
 ||adkmbc.com^
 ||adkybbwirviiw.site^
 ||adlane.info^
+||adlhbfkgojhok.online^
 ||adligature.com^
 ||adlogists.com^
 ||adlserq.com^
@@ -74899,6 +74894,7 @@ browsershots.org#@#.advert_area
 ||ajfqftuacgmkq.site^
 ||ajggnilcptlgz.site^
 ||ajgqizdtuox.in^
+||ajhkkjsbtsusx.site^
 ||ajizkkarmlzxb.space^
 ||ajjgakza.in^
 ||ajklhtxmbqoyn.site^
@@ -75024,6 +75020,7 @@ browsershots.org#@#.advert_area
 ||aleppobragslutayo.cyou^
 ||alertbread.me^
 ||alertcitrus.com^
+||alertednanesnoebcd.cyou^
 ||aleshotglairesdecodon.cfd^
 ||aleshotunwiped.com^
 ||aletheanunlet.cfd^
@@ -75071,6 +75068,7 @@ browsershots.org#@#.advert_area
 ||aliverock.pro^
 ||aliwjo.com^
 ||aljbusvenybfw.website^
+||aljkryfu.in^
 ||aljothcgodyrw.space^
 ||aljoxrnwaatx.in^
 ||alkbztuvuctbn.online^
@@ -75265,6 +75263,7 @@ browsershots.org#@#.advert_area
 ||amovsodwrogxp.online^
 ||amoyprecary.cyou^
 ||amphitqakalf.in^
+||ampsglided.cyou^
 ||ampulemaficbelches.cfd^
 ||ampweugsobwzb.website^
 ||ampxchange.com^
@@ -76909,6 +76908,7 @@ browsershots.org#@#.advert_area
 ||be33c66794.com^
 ||beakedlacmoid.cfd^
 ||beakfuljato.com^
+||beaksattargarron.cfd^
 ||bealafulup.com^
 ||bearinggulp.com^
 ||bearscutte.com^
@@ -76929,6 +76929,7 @@ browsershots.org#@#.advert_area
 ||becketcoffee.com^
 ||beckslouping.cfd^
 ||becorsolaom.com^
+||becostnaim.cyou^
 ||becosttobacco.qpon^
 ||becrossblendes.cyou^
 ||becrustarmsize.com^
@@ -77244,6 +77245,7 @@ browsershots.org#@#.advert_area
 ||bglpxyquewvdp.site^
 ||bgnejjmqennoj.site^
 ||bgpgfkaz.com^
+||bgppjhokxhlaw.website^
 ||bgqamxuxabntp.space^
 ||bgqxbwckfcdsq.site^
 ||bgtee.com^
@@ -78372,6 +78374,7 @@ browsershots.org#@#.advert_area
 ||bubblygalaxy.com^
 ||bubblygrain.biz^
 ||bubblyharbor.com^
+||bubblynest.biz^
 ||bubwivnijti.in^
 ||bucabjnocfjgu.website^
 ||bucarezend.cfd^
@@ -78459,6 +78462,7 @@ browsershots.org#@#.advert_area
 ||bunningscapple.com^
 ||bunnyassetsworn.com^
 ||bunth.net^
+||bunyaclass.com^
 ||buojbmprywppy.site^
 ||buomdeeibnace.online^
 ||buoyagedubbahmah.cyou^
@@ -79131,6 +79135,7 @@ browsershots.org#@#.advert_area
 ||ccncyngyyiwpz.space^
 ||ccnvdnqahkmno.space^
 ||ccpdaindrmyyx.online^
+||ccpnyxrevzqes.online^
 ||ccpqzlqzfxqey.space^
 ||ccqfqdwfdcvjo.online^
 ||ccrdcfkugujnl.space^
@@ -79776,6 +79781,7 @@ browsershots.org#@#.advert_area
 ||ckorbrwcql.com^
 ||ckpchhhnhbsle.site^
 ||ckplyddwkkvek.online^
+||ckpuadkwbvmni.site^
 ||ckraeblqhqleo.website^
 ||ckrf1.com^
 ||ckrosvsppslck.site^
@@ -80114,6 +80120,7 @@ browsershots.org#@#.advert_area
 ||cocambgwyeeym.website^
 ||coccidmiaows.com^
 ||cochinvoided.cyou^
+||cochondrupose.cfd^
 ||cockeyenomes.com^
 ||cockiesbonnne.com^
 ||cockilyunwhite.com^
@@ -81126,6 +81133,7 @@ browsershots.org#@#.advert_area
 ||curvedheldideal.com^
 ||curvemodernforester.com^
 ||curyingarmenic.qpon^
+||cuseczoilism.click^
 ||customads.co^
 ||customaryprevention.com^
 ||customslongest.com^
@@ -81329,6 +81337,7 @@ browsershots.org#@#.advert_area
 ||czwxxvdortbuh.space^
 ||czyiwbslpkcbq.site^
 ||czynhitkvjkkw.space^
+||czyoaztpaplmd.space^
 ||czzbkqsxipgtm.site^
 ||czzhejnrhgtsc.site^
 ||d-agency.net^
@@ -81549,6 +81558,8 @@ browsershots.org#@#.advert_area
 ||dawngrig.qpon^
 ||dawnsunset.me^
 ||dawnsunset.org^
+||dawnwaterfall.biz^
+||dawnwaterfall.mobi^
 ||dawonfjvwjcaj.online^
 ||daxtgseqgwbsn.space^
 ||daxtnnqlppovj.space^
@@ -81824,6 +81835,7 @@ browsershots.org#@#.advert_area
 ||dehorsunseat.cyou^
 ||dehvgmbchvkcm.online^
 ||deicidetwos.com^
+||deiparacineole.com^
 ||deixislathen.click^
 ||deizyzaxeogkc.space^
 ||dejebitmmmzpb.online^
@@ -82024,6 +82036,7 @@ browsershots.org#@#.advert_area
 ||devoteegibberishsinister.com^
 ||devuba.xyz^
 ||devudorqmuvscn.com^
+||dewaxeyrir.cfd^
 ||dewermedidii.qpon^
 ||dewierwurley.cyou^
 ||dewtrymayhems.qpon^
@@ -82597,6 +82610,7 @@ browsershots.org#@#.advert_area
 ||dnvtyawatdnrr.site^
 ||dnwmeaivtrhfp.site^
 ||dnxhzlty.com^
+||dnyrvlaaiwotp.space^
 ||dnzfcxliyqzvx.website^
 ||dnzqmyegpjkih.online^
 ||dnzsyouiexcar.space^
@@ -82672,6 +82686,7 @@ browsershots.org#@#.advert_area
 ||donehumoral.cyou^
 ||doninjaskr.com^
 ||donovantimersstrone.qpon^
+||donsmwtmejuiw.site^
 ||donttbeevils.de^
 ||donuheridimylo.com^
 ||doo888x.com^
@@ -83674,6 +83689,7 @@ browsershots.org#@#.advert_area
 ||eahxyvlt.com^
 ||eajmeainaeeiq.site^
 ||eajzmygfeyoxg.online^
+||ealariiuckkig.site^
 ||ealeo.com^
 ||ealgzcqoehebi.site^
 ||ealjjdpbledwq.site^
@@ -83731,6 +83747,7 @@ browsershots.org#@#.advert_area
 ||eawdhifx.com^
 ||eawkxpuyrbkvx.website^
 ||eawlyrypfeats.website^
+||eaycvhjga.com^
 ||eaymqldxokynf.site^
 ||eazqiicorbzpm.site^
 ||eazyleads.com^
@@ -84653,6 +84670,7 @@ browsershots.org#@#.advert_area
 ||eqnylgdftigke.website^
 ||eqocincfsnhdx.online^
 ||eqodnmjyvanim.space^
+||eqoipgqasuebn.space^
 ||eqojdtfdfbtie.site^
 ||eqomybdpawjfg.site^
 ||eqoz31mx818qiil4p7tfg.cfd^
@@ -84708,6 +84726,7 @@ browsershots.org#@#.advert_area
 ||ergonomicparadeupstroke.com^
 ||erhkyebogpkfk.online^
 ||erhlyvjhetcad.online^
+||erhwolcgs.com^
 ||erianswarmysyruped.cfd^
 ||ericaseugeniebeefalo.cyou^
 ||ericastars.cyou^
@@ -85710,6 +85729,7 @@ browsershots.org#@#.advert_area
 ||ffydtfgsiuxxe.online^
 ||ffzljtcftssxn.space^
 ||ffzlvipdtkska.space^
+||fgabkdfzadlbv.space^
 ||fgcsjswknyyoo.website^
 ||fgcxmwiaayzmg.space^
 ||fggjrptybynnt.space^
@@ -85932,9 +85952,11 @@ browsershots.org#@#.advert_area
 ||fistfulrilly.qpon^
 ||fistpoke.com^
 ||fitacxak.in^
+||fitchturus.click^
 ||fitlyzincic.com^
 ||fitnesseternalsignificant.com^
 ||fitnessflashyhopeless.com^
+||fitrinsysrcxe.website^
 ||fitrvgqe.com^
 ||fitsamongst.com^
 ||fitseuphory.cfd^
@@ -86467,6 +86489,7 @@ browsershots.org#@#.advert_area
 ||fqoncscqpnypa.online^
 ||fqqwubotkwynt.site^
 ||fqrbsgwelcypat.com^
+||fqrwogwp5wljfukgco.rest^
 ||fqtmywyncpzwl.space^
 ||fqtnrtpqlks.com^
 ||fqtvrcurgrstr.online^
@@ -86839,6 +86862,7 @@ browsershots.org#@#.advert_area
 ||fwmknvveyfahw.site^
 ||fwmrm.net^
 ||fwnezrrjmbjjl.space^
+||fwnorokfdrvmt.website^
 ||fwnvfwpa.com^
 ||fwovjoomvhbpf.website^
 ||fwquutbqiiswb.site^
@@ -86846,6 +86870,7 @@ browsershots.org#@#.advert_area
 ||fwrtzdlspzybl.space^
 ||fwrwgyunuyjyb.online^
 ||fwsgswdhycryx.space^
+||fwsrzdfbofyhk.space^
 ||fwtlvkgbmqqme.space^
 ||fwtrck.com^
 ||fwukmbgxoir.com^
@@ -87046,6 +87071,7 @@ browsershots.org#@#.advert_area
 ||gamnorard.cfd^
 ||gamutscrewed.com^
 ||gandrad.org^
+||gandulpipery.rest^
 ||gandumdiamant.cfd^
 ||gangedgreaten.cyou^
 ||ganggeneticallypartially.com^
@@ -87408,6 +87434,7 @@ browsershots.org#@#.advert_area
 ||gfxlkemrkltqz.online^
 ||gfyjibsyslrle.online^
 ||ggbimicpnickm.site^
+||ggdlpmelvpfd.com^
 ||ggfpasvmhfxyb.website^
 ||gggblvs.com^
 ||gggpppht.com^
@@ -87485,6 +87512,7 @@ browsershots.org#@#.advert_area
 ||giaolrkihpcit.site^
 ||giaythethaonuhcm.com^
 ||gibblesunp.qpon^
+||gibbousjarfuls.rest^
 ||gibbusdauber.qpon^
 ||gibedencave.cfd^
 ||gibres.xyz^
@@ -87528,6 +87556,7 @@ browsershots.org#@#.advert_area
 ||gildersclashee.com^
 ||gilgulberat.cfd^
 ||gilgulbulbarcrommel.cfd^
+||giljdsisebdav.website^
 ||gillyspencie.com^
 ||giltencashibo.cfd^
 ||gilylqiazyyei.site^
@@ -88581,6 +88610,7 @@ browsershots.org#@#.advert_area
 ||gzkufomgzjzug.online^
 ||gzkzidlwj.com^
 ||gzlcdrxypijir.site^
+||gzlqxjxjdnkhn.online^
 ||gzmftfhecexxm.com^
 ||gznyfblintdcj.website^
 ||gzooedejrrjog.website^
@@ -88877,12 +88907,15 @@ browsershots.org#@#.advert_area
 ||hbloveinfo.com^
 ||hblsqhwlsfuax.space^
 ||hbmjhfdxtwhwq.website^
+||hbmsblupsgotz.online^
 ||hbmufipefxfts.website^
+||hbojbehxgsizy.site^
 ||hbpfqkq4c38it4.cfd^
 ||hbpvbimhohfls.space^
 ||hbpwxguusxnzg.website^
 ||hbqoawdapasiv.space^
 ||hbr2czm7pfy994i.rest^
+||hbrozkhxvxiiu.site^
 ||hbucccjxiljwy.site^
 ||hbuwnkqnpsskn.space^
 ||hbvgidhsgmjrz.website^
@@ -89062,6 +89095,7 @@ browsershots.org#@#.advert_area
 ||hemzwfinlnwoi.site^
 ||hencebright.com^
 ||hencefiner.com^
+||hendsnipes.com^
 ||hentaigold.net^
 ||hentaitracking.com^
 ||hentheautumnca.org^
@@ -89225,6 +89259,7 @@ browsershots.org#@#.advert_area
 ||hiabeoqxxqnec.online^
 ||hiantcoling.cyou^
 ||hiasor.com^
+||hiationpescod.cyou^
 ||hibids10.com^
 ||hiboowbrkegop.site^
 ||hickeysideaful.com^
@@ -89439,6 +89474,7 @@ browsershots.org#@#.advert_area
 ||hlserve.com^
 ||hltgrgqeodrti.site^
 ||hlumreexivler.space^
+||hlwbjfufqzlwc.site^
 ||hlzz3qt35ko683.rest^
 ||hmadkixrebk.in^
 ||hmafbkrm.com^
@@ -89797,6 +89833,7 @@ browsershots.org#@#.advert_area
 ||hrihqgbkuarzq.online^
 ||hrjarhlgpebrw.site^
 ||hrjkfqcdkmtsc.space^
+||hrkncbjpb.com^
 ||hrllzdgzyzoiy.website^
 ||hrlvadtkfqils.space^
 ||hrnliywumxxp.com^
@@ -91341,6 +91378,7 @@ browsershots.org#@#.advert_area
 ||isolatedovercomepasted.com^
 ||isoucarmtosoz.online^
 ||isovwtytofnzy.website^
+||ispcxnywkmmzk.space^
 ||ispehcsibrwft.site^
 ||ispeirmusyrvn.online^
 ||ispnsjcdiubjf.online^
@@ -91402,6 +91440,7 @@ browsershots.org#@#.advert_area
 ||itskiddoan.club^
 ||itsmillionlead.com^
 ||itstuffnews.com^
+||ittbpzyoxdqmu.site^
 ||ittnkzxsfggqx.website^
 ||ittoxicroakon.club^
 ||itubglwvthjwop6qtukfjfbnw.cfd^
@@ -91532,6 +91571,7 @@ browsershots.org#@#.advert_area
 ||ixmmlinyririp.space^
 ||ixnp.com^
 ||ixodianstridor.rest^
+||ixodidspissy.com^
 ||ixorituyaubcu.site^
 ||ixrkpkhdiwtej.website^
 ||ixrrzaiiucxla.site^
@@ -91750,6 +91790,7 @@ browsershots.org#@#.advert_area
 ||jbxaijiiblsal.site^
 ||jbxdfwwnzxlnf.website^
 ||jbyajwmnljpsy.site^
+||jbyjpnn5uww9zthql245r1julke.rest^
 ||jc29kyhiyn73vrl7t3ek9o.cfd^
 ||jcbnozxsotycs.website^
 ||jcbvxknlgmbrr.site^
@@ -92614,6 +92655,7 @@ browsershots.org#@#.advert_area
 ||juvwamljginkv.space^
 ||juwkpkfvkmbix.site^
 ||juwxqazrxupdg.space^
+||juxpfowuga.in^
 ||juymjvrjpbdpg.site^
 ||juzipqheakaqm.website^
 ||jvaxsufsyldqj.space^
@@ -93634,6 +93676,7 @@ browsershots.org#@#.advert_area
 ||kqpfniauomrpx.online^
 ||kqpgwkhnimytq.online^
 ||kqsebncdjeuuj.site^
+||kqshzqadfbytl.com^
 ||kqtnaffyyovcq.online^
 ||kqtqgoyjmbtev.site^
 ||kqtvtoydzrfqc.site^
@@ -93868,6 +93911,7 @@ browsershots.org#@#.advert_area
 ||kwtflfslfpzku.site^
 ||kwurfhirnzzcz.space^
 ||kwvbruqjbjhol.space^
+||kwwjfkegmlqwv.space^
 ||kwxpnnljzuwop.site^
 ||kwxxuqnikarny.site^
 ||kwxytrygpcmxu.space^
@@ -94426,6 +94470,7 @@ browsershots.org#@#.advert_area
 ||leopardmoss.com^
 ||leoraruminal.rest^
 ||leoyard.com^
+||lepagemyrrhed.cyou^
 ||leperosangar.cyou^
 ||lepetitdiary.com^
 ||leplvcbadrmgb.space^
@@ -95103,6 +95148,7 @@ browsershots.org#@#.advert_area
 ||loudbasses.cyou^
 ||louderappletcoma.com^
 ||louderarupa.cfd^
+||loufqcdqtyemt.com^
 ||loughstrenailoory.cyou^
 ||louiesphase.com^
 ||louiseselung.com^
@@ -95135,6 +95181,7 @@ browsershots.org#@#.advert_area
 ||lownthecia.cfd^
 ||loworiginatepalette.com^
 ||lowrietackled.cyou^
+||lowseturkdom.rest^
 ||lowshoer.click^
 ||lowtrainer.com^
 ||lowwoodtanner.cfd^
@@ -96460,6 +96507,7 @@ browsershots.org#@#.advert_area
 ||mistendchukkas.cfd^
 ||mistindue.click^
 ||mistrysurgedcocomat.cyou^
+||mistryyawnedmorros.cyou^
 ||mistshell.biz^
 ||misty-president.com^
 ||mistysteel.co^
@@ -96784,6 +96832,7 @@ browsershots.org#@#.advert_area
 ||monkmanagementtuesday.com^
 ||monoazotupelos.com^
 ||monodunger.com^
+||monohideout.com^
 ||monomerenjail.qpon^
 ||monorailnailtributary.com^
 ||monozoaoarlop.com^
@@ -97401,6 +97450,7 @@ browsershots.org#@#.advert_area
 ||mznkhtumfgify.site^
 ||mzobzzwvgawbn.space^
 ||mzol7lbm.com^
+||mzouuazhgxlcg.site^
 ||mzprtajs.com^
 ||mzrawmzkdtbvd.online^
 ||mzsodbvjicria.site^
@@ -97409,6 +97459,7 @@ browsershots.org#@#.advert_area
 ||mztqcqhdbujiw.space^
 ||mztqypcygmeii.online^
 ||mzuysbuobznsc.online^
+||mzxbyznjjnrqb.website^
 ||mzxpqrtmyhqqm.online^
 ||mzykitcgblmwl.online^
 ||mzypnfarkhqww.site^
@@ -98823,6 +98874,7 @@ browsershots.org#@#.advert_area
 ||oapxpwezfcdla.site^
 ||oardilin.com^
 ||oarsmanmicro.cfd^
+||oasahmsuflqwh.space^
 ||oasdexjzxetlj.site^
 ||oaterisobarheaths.cfd^
 ||oathannually.com^
@@ -98978,6 +99030,7 @@ browsershots.org#@#.advert_area
 ||ocpolgam.com^
 ||ocpwlmqdpkdnn.site^
 ||ocqmbcwysestl.website^
+||ocqvmjmfqxxpf.site^
 ||ocqywlcwfwypz.online^
 ||ocracyaftmost.cfd^
 ||ocrgduldhsxkc.site^
@@ -99358,6 +99411,7 @@ browsershots.org#@#.advert_area
 ||okjlteobj.com^
 ||okjnrulwil.in^
 ||okjrzejattkco.online^
+||okjykhaovizhu.site^
 ||okkezcbcjnkel.website^
 ||okku84mt.xyz^
 ||okkxvcuspgayc.site^
@@ -99503,6 +99557,7 @@ browsershots.org#@#.advert_area
 ||omwvapmytccsc.online^
 ||omwvtaafvqa.in^
 ||omzal.com^
+||omzkarciv.in^
 ||omzkdhbltgcyi.website^
 ||omzmakqcynnbt.site^
 ||onasmiris.com^
@@ -99750,6 +99805,7 @@ browsershots.org#@#.advert_area
 ||oqpelffjccmjf.space^
 ||oqphmccprsyie.site^
 ||oqqaagrfdsaxu.online^
+||oqremiyjududy.online^
 ||oqrrrulukth.in^
 ||oqsfkkoakxhjj.space^
 ||oqsuhoaevgmnz.site^
@@ -100170,6 +100226,7 @@ browsershots.org#@#.advert_area
 ||owndangle.com^
 ||owndata.network^
 ||owouqmotnfwan.space^
+||owovfdbpuymfa.online^
 ||owqdkqshefhbi.website^
 ||owrkwilxbw.com^
 ||owrmsecvuojhb.online^
@@ -101241,6 +101298,7 @@ browsershots.org#@#.advert_area
 ||pine-assets.space^
 ||pineegypt.com^
 ||pinesandsoup.com^
+||pinjramoslem.com^
 ||pinkedanoxic.com^
 ||pinklabel.com^
 ||pinklycasinet.cyou^
@@ -101327,6 +101385,7 @@ browsershots.org#@#.advert_area
 ||pjdfhfwnhkqhc.space^
 ||pjdjlrmelqxzh.site^
 ||pjdpsycbcmdns.website^
+||pjdszhppkuoya.site^
 ||pjfddwmshnaee.online^
 ||pjftmfviznqfh.online^
 ||pjgydqynrpxh.com^
@@ -101445,6 +101504,7 @@ browsershots.org#@#.advert_area
 ||playukinternet.com^
 ||playvideoclub.com^
 ||playvideodirect.com^
+||plbahldzxqmzj.online^
 ||plboidbbqmxfa.website^
 ||plbpzwoxisdwb.website^
 ||plbqsafhuanug.com^
@@ -101586,6 +101646,7 @@ browsershots.org#@#.advert_area
 ||pne8jpfkywx1hewo6.cfd^
 ||pneumahameil.com^
 ||pnezhyeoxtvjg.site^
+||pngxnzpr.com^
 ||pnimumhijt.com^
 ||pnlfwynfluazv.site^
 ||pnmoqezch.com^
@@ -101990,6 +102051,7 @@ browsershots.org#@#.advert_area
 ||preferencemuscle.com^
 ||preferencenail.com^
 ||preferouter.com^
+||prefillreavers.click^
 ||prefixbesidesbetray.com^
 ||prefleks.com^
 ||preformbiunial.com^
@@ -103090,6 +103152,7 @@ browsershots.org#@#.advert_area
 ||qlbhirrcdfrjn.website^
 ||qlcbxdnymc.com^
 ||qlcmnszrrzdsp.website^
+||qldlxhchdtqlu.online^
 ||qlfqkjluvz.com^
 ||qlhbogdkshotr.website^
 ||qlihcdthteggq.site^
@@ -103283,6 +103346,7 @@ browsershots.org#@#.advert_area
 ||qraollantiaiv.online^
 ||qrayduqzmtuhl.online^
 ||qrbbbsnqrdyei.site^
+||qrbptbpztjrwq.site^
 ||qrdeojhkzcnux.online^
 ||qrdtlsunudeoy.site^
 ||qrevdusqviats.space^
@@ -103700,6 +103764,7 @@ browsershots.org#@#.advert_area
 ||raegkyil.com^
 ||raejvjtrqqchp.space^
 ||raejwfqcdketq.website^
+||raekmwtgaorer.site^
 ||raeonsgcxhjtk.site^
 ||rafekunbi.com^
 ||raffleprotectionbow.com^
@@ -103864,6 +103929,7 @@ browsershots.org#@#.advert_area
 ||rayxgenlibtcl.space^
 ||razeebisons.com^
 ||razzlylyttas.click^
+||rb8e4ee996zkok6on3u.rest^
 ||rbbwelakkacnb.website^
 ||rbcxfemcnoobvw.com^
 ||rbdfwuffoodto.online^
@@ -104824,6 +104890,7 @@ browsershots.org#@#.advert_area
 ||rlkgonihsmmsh.online^
 ||rlmshqyyumvpt.site^
 ||rlmtpmsnojdaa.online^
+||rlmxouhrwddub.website^
 ||rlogscbdafnjf.site^
 ||rlqaepldbfpar.site^
 ||rlrjrfmcgqakj.space^
@@ -105103,6 +105170,7 @@ browsershots.org#@#.advert_area
 ||rppwvulnvdjxw.site^
 ||rpqmxkobtbydz.site^
 ||rprdrouhlrnys.site^
+||rprnakthxkxig.site^
 ||rprpphnyczvva.site^
 ||rpselrrnaeqyo.site^
 ||rpts.org^
@@ -105383,6 +105451,7 @@ browsershots.org#@#.advert_area
 ||russellminorpresumptuous.com^
 ||russeltariana.rest^
 ||rustfulzips.cfd^
+||rustingmajassubtask.cfd^
 ||rustreamueixa.rest^
 ||rustscrupulousstates.com^
 ||rustydrawer.com^
@@ -105543,6 +105612,7 @@ browsershots.org#@#.advert_area
 ||rzojvqmbqhigv.website^
 ||rzosuxeqowwvf.site^
 ||rzqhwdljfufdn.online^
+||rzrnfdupmhxqz.website^
 ||rzsqfxjdrtdsc.online^
 ||rzudujudehhwn.online^
 ||rzuitwlxozftj.website^
@@ -105585,6 +105655,7 @@ browsershots.org#@#.advert_area
 ||sacfzbeepndsj.space^
 ||sachetfolkseydivort.cfd^
 ||sachetscrane.qpon^
+||saciandupes.com^
 ||sackedphil.com^
 ||sacobrtfeakk.in^
 ||sacralsbusby.com^
@@ -105795,6 +105866,7 @@ browsershots.org#@#.advert_area
 ||saxqnqyjusmxo.online^
 ||saxtxyidygpnh.site^
 ||sayawharfed.cfd^
+||sayinghaidanbios.cyou^
 ||sayingsleecheszaffree.cfd^
 ||sb-stat1.com^
 ||sbaaesvdnhqnc.online^
@@ -105818,6 +105890,7 @@ browsershots.org#@#.advert_area
 ||sblitlemryhbv.site^
 ||sbmytranhoisr.online^
 ||sbnhctenrfzib.site^
+||sbocncioyllgz.online^
 ||sbqtcdlhovfag.website^
 ||sbrxizryixvpz.space^
 ||sbrxqximkoeig.website^
@@ -105950,6 +106023,7 @@ browsershots.org#@#.advert_area
 ||screwdriverblizzard.com^
 ||screwup.me^
 ||scrimshinoid.com^
+||scrinecavate.com^
 ||scripasok.com^
 ||scriptcdn.net^
 ||scriptscalumnychirp.com^
@@ -106053,6 +106127,7 @@ browsershots.org#@#.advert_area
 ||searingcavelet.rest^
 ||seascultussnarly.cfd^
 ||seasickeranist.com^
+||seasideramekinbudded.cfd^
 ||seasideunevenbowl.com^
 ||seastaracedy.qpon^
 ||seaterangrily.cyou^
@@ -106914,6 +106989,7 @@ browsershots.org#@#.advert_area
 ||sljgtpfvyfgod.space^
 ||sljzidwidlgul.online^
 ||sllbaqteaonea8uia4ddcveggfogua1a.com^
+||sllkctrvtwohd.online^
 ||slluhezaxbzwl.space^
 ||slmmxxqfaxtpi.website^
 ||slmpjaeljsjkt.website^
@@ -107134,6 +107210,7 @@ browsershots.org#@#.advert_area
 ||snubbedtroue.com^
 ||snubmailing.com^
 ||snudgeoxbrake.shop^
+||snuffedfinesse.com^
 ||snuggerbitypichitched.cfd^
 ||snugifysiuslaw.shop^
 ||snugwednesday.com^
@@ -107574,6 +107651,7 @@ browsershots.org#@#.advert_area
 ||sprkl.io^
 ||sproose.com^
 ||sprucedvanessa.qpon^
+||spruceplant.biz^
 ||sprungextraordinaryhonorary.com^
 ||spry-glad.pro^
 ||spry-trick.com^
@@ -107639,6 +107717,7 @@ browsershots.org#@#.advert_area
 ||squirequintar.click^
 ||squireschasers.cfd^
 ||squirestankie.com^
+||squitechardsirones.cfd^
 ||sqwiyhokurecf.online^
 ||sqxbojbkjdved.online^
 ||sqxheijmepcme.space^
@@ -109390,6 +109469,7 @@ browsershots.org#@#.advert_area
 ||tjosjuihqnxke.online^
 ||tjpeczevnjrws.space^
 ||tjpgfjnfrqbpq.website^
+||tjqskryhjibxj.site^
 ||tjqwbnhnazllz.online^
 ||tjsjukhwagxjm.com^
 ||tjswoufpfcltp.online^
@@ -109782,6 +109862,7 @@ browsershots.org#@#.advert_area
 ||tptzdsroorcea.space^
 ||tpumzufuycifk.space^
 ||tpunfpudxsgvs.online^
+||tpvrmpbkrxrz.com^
 ||tpxjcnvawwvbn.space^
 ||tpxludqpybpkx.store^
 ||tpxxgiegfobee.website^
@@ -109872,6 +109953,7 @@ browsershots.org#@#.advert_area
 ||trailerchauffeurfascinating.com^
 ||trailerheavendirectness.com^
 ||trailexcitingajar.com^
+||trailpark.biz^
 ||trailwind.biz^
 ||trailwind.me^
 ||trailwind.pro^
@@ -110065,6 +110147,7 @@ browsershots.org#@#.advert_area
 ||trtxdgieawlao.space^
 ||truanet.com^
 ||trucciqipfz.in^
+||trucesgabbers.cfd^
 ||truckerguises.click^
 ||trucklowest.com^
 ||trudgerexcused.com^
@@ -110349,6 +110432,7 @@ browsershots.org#@#.advert_area
 ||tvprocessing.com^
 ||tvpuyqahomc.com^
 ||tvqamnmdgqaes.space^
+||tvsagvzrifspl.online^
 ||tvtbscuqmanrg.online^
 ||tvvbtwcvbcygh.online^
 ||tvvkgclmndaox.space^
@@ -110868,6 +110952,7 @@ browsershots.org#@#.advert_area
 ||ukankingwithea.com^
 ||ukegpnsbemegy.store^
 ||ukeovxygndoxt.site^
+||ukfgpjnajshbr.site^
 ||ukgbrdzjacdhk.website^
 ||ukgfsqh.com^
 ||ukgpdwbdqkfhc.website^
@@ -110968,6 +111053,7 @@ browsershots.org#@#.advert_area
 ||umnnjpcfdcegy.website^
 ||umokmojaxtwrj.online^
 ||umommy.cyou^
+||ump3hr3k2myr5i8on4n7ixbrx6rn25li2u.cfd^
 ||umpirerevved.com^
 ||umplcjvqwpt.com^
 ||umppzuuvjgbjs.website^
@@ -111131,6 +111217,7 @@ browsershots.org#@#.advert_area
 ||unhentextanceupher.cyou^
 ||unhitchdusks.click^
 ||unhurtdittay.click^
+||unhusksveinous.com^
 ||uniatherbane.cyou^
 ||uniblehijinks.com^
 ||unicornpride123.com^
@@ -111946,6 +112033,7 @@ browsershots.org#@#.advert_area
 ||vapourdifferenceszealot.com^
 ||vaqetroicqqfz.space^
 ||vaqjgbsmdrqzp.website^
+||vaquerogarvey.rest^
 ||vaqvpxrodhcoj.online^
 ||varahanbocardo.rest^
 ||variabilityaviationmutiny.com^
@@ -112160,6 +112248,7 @@ browsershots.org#@#.advert_area
 ||venulesplack.cfd^
 ||vepuozmgxacpnj.com^
 ||verandahgrantimpetus.com^
+||verandaictericautoma.cyou^
 ||verbassistance.com^
 ||verbsponsor.com^
 ||verditecombs.com^
@@ -112217,6 +112306,7 @@ browsershots.org#@#.advert_area
 ||vexohnhuwyykl.com^
 ||vexolinu.com^
 ||vexprjpisorhi.com^
+||veygrecmbugnz.online^
 ||vfamnpvtqmhpw.site^
 ||vfbyodygylncy.site^
 ||vfcakwrxiaaws.site^
@@ -112348,6 +112438,7 @@ browsershots.org#@#.advert_area
 ||viewclc.com^
 ||viewflood.com^
 ||viewpath.xyz^
+||vifnhgjcdfepj.website^
 ||vigcvrvqqcapb.site^
 ||vigiasindaminmentor.cfd^
 ||vigilancebreaking.com^
@@ -112580,6 +112671,7 @@ browsershots.org#@#.advert_area
 ||vmkxwzvxlexlm.site^
 ||vmmcdn.com^
 ||vmmimgei.com^
+||vmmqwkwhbrkhb.space^
 ||vmnerjogspeax.site^
 ||vmngxjiczmmzm.site^
 ||vmnrzsiazgmck.space^
@@ -112701,6 +112793,7 @@ browsershots.org#@#.advert_area
 ||vpfjruhgzfjy.com^
 ||vphcbereqtnlb.space^
 ||vpico.com^
+||vpilwxirssxod.site^
 ||vpipi.com^
 ||vpjaqzbf.com^
 ||vpjontna.com^
@@ -113330,6 +113423,7 @@ browsershots.org#@#.advert_area
 ||wcwysdfmiznik.online^
 ||wcxgvwihfoimx.site^
 ||wcydtrbulrgob.online^
+||wcyrikwbxlrbu.space^
 ||wcz8hff2kt7rglyc3xjf5r.cfd^
 ||wczaniwwrotyc.site^
 ||wdahqumfpnmav.space^
@@ -113484,6 +113578,7 @@ browsershots.org#@#.advert_area
 ||wendicrouthy.com^
 ||wendoilfish.com^
 ||wendscroatan.qpon^
+||wenfribble.com^
 ||wenhurt.cfd^
 ||wenog.com^
 ||wenoolgo.icu^
@@ -113774,6 +113869,7 @@ browsershots.org#@#.advert_area
 ||winchesmondodenude.cfd^
 ||windacerbity.com^
 ||windfallleavebrawl.com^
+||winding-bus.pro^
 ||winding-hurt.com^
 ||windowsvow.com^
 ||windowylarvule.com^
@@ -113893,6 +113989,7 @@ browsershots.org#@#.advert_area
 ||wjusebmfzsclv.com^
 ||wjwdlfxtdydci.store^
 ||wjwnubjrgbmic.site^
+||wjwwkdibflcuv.space^
 ||wjxdmbftniafy.website^
 ||wjxjkwqbqvtsr.space^
 ||wjytsycukilta.online^
@@ -113957,6 +114054,7 @@ browsershots.org#@#.advert_area
 ||wmcgmujyedmxu.site^
 ||wmdvampzbrzyg.online^
 ||wmedps.com^
+||wmeodfqac.in^
 ||wmeoznybzmddz.space^
 ||wmfkwmvquitpi.site^
 ||wmhq8tw8t5ju3y.rest^
@@ -114153,6 +114251,7 @@ browsershots.org#@#.advert_area
 ||wouldntdemarks.cyou^
 ||woundedslumgum.cyou^
 ||wowgwmezvkuav.site^
+||wowjcdpdfyogo.space^
 ||wowrapidly.com^
 ||woxbnkonxwvrk.site^
 ||woyawayluger.qpon^
@@ -114437,6 +114536,7 @@ browsershots.org#@#.advert_area
 ||wvxudfshkgolb.site^
 ||wvyjicdtzesrd.website^
 ||wvyrjaskgtuxx.online^
+||wvytgefhjslwp.website^
 ||wvyyuwtuefgdl.space^
 ||wvyzrjkcwqfut.site^
 ||wvzoezmzjgixc.space^
@@ -114670,6 +114770,7 @@ browsershots.org#@#.advert_area
 ||xcelsiusadserver.com^
 ||xcghuqqdobela.website^
 ||xcgqfltvwjepr.space^
+||xcgytoiykzxml.website^
 ||xchjfjdfvagmb.online^
 ||xcjpzefoktujd.site^
 ||xcjrixlzzfkce.online^
@@ -114701,6 +114802,7 @@ browsershots.org#@#.advert_area
 ||xdisplay.site^
 ||xdiwbc.com^
 ||xdjrubbfsyrzq.site^
+||xdlaaefyhlfgg.site^
 ||xdlbfzopnshaa.site^
 ||xdltzbmlplnui.site^
 ||xdlzrggqyqukz.space^
@@ -114977,6 +115079,7 @@ browsershots.org#@#.advert_area
 ||xlgoifvljhnyp.online^
 ||xlgqoxvlwajus.site^
 ||xlgwkrqwjnopd.online^
+||xlgyrtvusrqrc.online^
 ||xlhhawtuhmnxw.site^
 ||xlhjhcxrddfuy.site^
 ||xliirdr.com^
@@ -115212,6 +115315,7 @@ browsershots.org#@#.advert_area
 ||xspijiazzoffk.site^
 ||xsqltdwuccamf.space^
 ||xsqnbjvylfrbw.website^
+||xsqrsuwlbqsui.space^
 ||xsqsskomtwkmw.space^
 ||xsqzditggsbkd.space^
 ||xsrbatihgyayg.site^
@@ -115359,6 +115463,7 @@ browsershots.org#@#.advert_area
 ||xwkvojadxcnyd.space^
 ||xwkwiakgumoyz.site^
 ||xwlketvkzf.com^
+||xwmpyyfvitkoe.site^
 ||xwnfmfvkxzbti.site^
 ||xwpjrdbaijfwz.online^
 ||xwqvytuiko.com^
@@ -115466,6 +115571,7 @@ browsershots.org#@#.advert_area
 ||xzmnwxbozpywv.site^
 ||xznjmpdfeooje.space^
 ||xznkqochfqjdv.website^
+||xzohglhkiaudq.online^
 ||xzooijyamgudj.online^
 ||xzoxfwmmnnnjfv.com^
 ||xzpottvpuhgom.site^
@@ -115716,8 +115822,10 @@ browsershots.org#@#.advert_area
 ||yevenchangos.cyou^
 ||yevvzltyoxbuy.website^
 ||yewsgooney.com^
+||yewtcfzhoupat.site^
 ||yexcultchwending.cfd^
 ||yexhsrfcrukeg.online^
+||yexzbvhqnhree.website^
 ||yeyswxtehnave.site^
 ||yezlduofqspds.online^
 ||yezzzrhgrkwli.space^
@@ -115902,6 +116010,7 @@ browsershots.org#@#.advert_area
 ||yknhfifccqozk.space^
 ||yknqgkiumy.com^
 ||ykozvjybzuctr.website^
+||ykrkjeggffskh.space^
 ||yksalenlqmlto.website^
 ||ykubfwztpzpvg.website^
 ||ykveifvdzadrl.online^
@@ -116003,6 +116112,7 @@ browsershots.org#@#.advert_area
 ||ynp76614fv3nj6i.rest^
 ||ynppqrvsmwfpz.space^
 ||ynpsubtm.com^
+||ynqcvtvnmzrtw.site^
 ||ynstnotkjxfmf.website^
 ||yntaegulwgqur.site^
 ||yntkpkwykfooj.site^
@@ -116304,6 +116414,7 @@ browsershots.org#@#.advert_area
 ||ywcqropdg.com^
 ||ywdxitjjvljdj.site^
 ||ywepfpptleofr.site^
+||ywfvhftzuippz.site^
 ||ywfwgkclolrob.space^
 ||ywfxjkoaeiojz.site^
 ||ywgtzagvalcaiy.com^
@@ -116643,6 +116754,7 @@ browsershots.org#@#.advert_area
 ||zezxeuydapept.site^
 ||zfamagnky.com^
 ||zfaxahmcus.com^
+||zfbtyicysqsyo.site^
 ||zfctrack.net^
 ||zfdjcefpkrbyt.site^
 ||zfdwjjqol.com^
@@ -138026,7 +138138,7 @@ gamcore.com##li.d-md-block > a[rel]
 ! ---- source: URLhaus Malicious URL Blocklist (https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh-online.txt) ----
 
 ! Title: Online Malicious URL Blocklist (AdGuard Home)
-! Updated: 2026-12-05T12:09:02Z
+! Updated: 2026-12-06T00:10:30Z
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://gitlab.com/malware-filter/urlhaus-filter
 ! License: https://gitlab.com/malware-filter/urlhaus-filter#license
@@ -138034,7 +138146,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||1.117.74.144^
 ||1.14.181.139^
 ||1.15.82.253^
-||1.189.118.133^
 ||1.55.243.196^
 ||1.94.146.36^
 ||1.95.51.146^
@@ -138044,7 +138155,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||101.21.11.177^
 ||101.29.17.196^
 ||101.3.133.78^
-||101.35.137.250^
 ||101.37.167.149^
 ||101.42.255.92^
 ||101.58.115.203^
@@ -138068,6 +138178,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||103.115.57.95^
 ||103.116.190.93^
 ||103.116.52.140^
+||103.12.148.18^
 ||103.123.98.220^
 ||103.125.163.10^
 ||103.145.31.238^
@@ -138080,11 +138191,10 @@ gamcore.com##li.d-md-block > a[rel]
 ||103.164.200.170^
 ||103.168.67.55^
 ||103.171.168.74^
-||103.172.186.175^
 ||103.173.173.98^
 ||103.180.241.200^
 ||103.187.151.107^
-||103.190.23.91^
+||103.203.210.102^
 ||103.206.139.61^
 ||103.208.181.162^
 ||103.209.184.118^
@@ -138095,9 +138205,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||103.226.124.232^
 ||103.226.249.227^
 ||103.245.10.51^
-||103.245.204.42^
 ||103.247.13.147^
-||103.247.164.242^
 ||103.30.92.188^
 ||103.36.80.114^
 ||103.39.139.222^
@@ -138108,7 +138216,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||103.68.95.197^
 ||103.74.5.124^
 ||103.75.190.47^
-||103.76.84.1^
 ||103.78.81.106^
 ||103.8.164.18^
 ||103.83.87.41^
@@ -138118,9 +138225,9 @@ gamcore.com##li.d-md-block > a[rel]
 ||104.199.248.167^
 ||104.219.248.200^
 ||105.112.83.93^
-||105.184.114.199^
-||105.224.80.81^
-||105.225.36.76^
+||105.157.28.84^
+||105.186.249.95^
+||105.186.84.74^
 ||105.225.72.151^
 ||106.12.47.232^
 ||106.14.58.169^
@@ -138130,13 +138237,14 @@ gamcore.com##li.d-md-block > a[rel]
 ||106.254.250.98^
 ||106.54.220.107^
 ||106.55.243.241^
+||107.172.172.208^
 ||107.180.89.159^
 ||107.198.40.184^
 ||108.165.95.35^
+||108.59.0.53^
 ||108.61.166.232^
 ||109.108.84.121^
 ||109.160.87.2^
-||109.166.211.222^
 ||109.193.105.79^
 ||109.207.216.197^
 ||109.207.217.114^
@@ -138152,7 +138260,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||110.173.53.101^
 ||110.173.53.99^
 ||110.227.197.204^
-||110.39.41.202^
 ||110.40.157.86^
 ||110.42.252.20^
 ||110.74.207.194^
@@ -138166,14 +138273,18 @@ gamcore.com##li.d-md-block > a[rel]
 ||111.230.37.219^
 ||111.235.143.155^
 ||111.57.151.202^
+||111.61.92.78^
 ||111.74.21.155^
 ||112.109.204.122^
 ||112.116.122.27^
 ||112.198.194.175^
 ||112.230.123.31^
+||112.232.29.116^
 ||112.232.89.240^
 ||112.237.140.19^
+||112.239.122.203^
 ||112.240.255.180^
+||112.246.112.100^
 ||112.247.88.33^
 ||112.248.102.140^
 ||112.248.103.196^
@@ -138181,12 +138292,10 @@ gamcore.com##li.d-md-block > a[rel]
 ||112.248.163.35^
 ||112.250.137.138^
 ||112.255.221.118^
-||112.31.189.32^
 ||112.4.110.22^
 ||112.4.110.42^
 ||112.44.253.35^
-||112.78.185.154^
-||112.78.43.109^
+||112.93.138.25^
 ||113.160.0.30^
 ||113.160.251.236^
 ||113.165.45.203^
@@ -138196,13 +138305,12 @@ gamcore.com##li.d-md-block > a[rel]
 ||113.228.241.182^
 ||113.229.80.152^
 ||113.231.211.218^
-||113.231.23.105^
 ||113.236.107.249^
 ||113.236.116.44^
 ||113.236.81.211^
+||113.237.105.122^
 ||113.250.188.15^
 ||113.254.36.153^
-||113.255.193.78^
 ||113.44.130.39^
 ||113.45.17.8^
 ||114.116.227.169^
@@ -138217,31 +138325,33 @@ gamcore.com##li.d-md-block > a[rel]
 ||115.178.100.190^
 ||115.190.165.108^
 ||115.190.250.28^
-||115.194.109.102^
 ||115.197.203.98^
 ||115.207.64.199^
-||115.209.201.163^
 ||115.227.171.3^
 ||115.240.70.185^
 ||115.49.41.30^
 ||115.49.77.181^
+||115.50.159.177^
 ||115.50.35.145^
-||115.51.124.187^
-||115.52.47.114^
+||115.51.47.53^
 ||115.53.195.255^
-||115.55.219.136^
+||115.53.240.214^
 ||115.55.231.35^
+||115.55.237.59^
 ||115.55.49.94^
+||115.55.9.200^
 ||115.56.164.192^
 ||115.57.228.95^
 ||115.57.249.95^
 ||115.57.251.208^
+||115.60.221.71^
 ||115.60.252.175^
+||115.62.116.217^
 ||115.62.189.159^
 ||115.62.34.115^
-||115.63.151.231^
 ||115.89.98.94^
 ||116.136.142.2^
+||116.138.242.217^
 ||116.140.12.235^
 ||116.205.168.247^
 ||116.58.51.90^
@@ -138253,6 +138363,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||117.102.208.80^
 ||117.131.92.150^
 ||117.157.17.194^
+||117.190.134.253^
 ||117.20.17.17^
 ||117.215.129.223^
 ||117.240.155.245^
@@ -138260,6 +138371,8 @@ gamcore.com##li.d-md-block > a[rel]
 ||117.72.112.223^
 ||117.72.125.206^
 ||117.72.220.70^
+||118.107.19.46^
+||118.113.119.231^
 ||118.140.76.210^
 ||118.173.198.122^
 ||118.178.133.241^
@@ -138279,14 +138392,16 @@ gamcore.com##li.d-md-block > a[rel]
 ||118.71.250.6^
 ||118.89.79.131^
 ||118.97.222.219^
+||119.114.174.161^
 ||119.117.252.134^
 ||119.15.92.78^
 ||119.162.164.119^
 ||119.165.89.154^
 ||119.167.7.48^
-||119.179.252.64^
+||119.179.130.231^
 ||119.18.145.147^
-||119.185.138.11^
+||119.186.196.227^
+||119.186.206.230^
 ||119.193.158.215^
 ||119.236.126.44^
 ||119.42.148.186^
@@ -138311,7 +138426,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||120.46.197.246^
 ||120.48.28.246^
 ||120.50.10.30^
-||120.76.202.116^
+||120.7.165.244^
 ||120.79.64.164^
 ||120.84.212.174^
 ||120.84.212.237^
@@ -138324,6 +138439,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||121.101.79.178^
 ||121.181.38.96^
 ||121.184.128.134^
+||121.196.109.255^
 ||121.202.142.68^
 ||121.202.153.132^
 ||121.202.196.93^
@@ -138333,6 +138449,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||121.202.208.237^
 ||121.202.209.31^
 ||121.202.209.46^
+||121.202.211.217^
 ||121.231.203.56^
 ||121.31.97.235^
 ||121.37.45.124^
@@ -138346,53 +138463,54 @@ gamcore.com##li.d-md-block > a[rel]
 ||122.170.8.40^
 ||122.179.136.112^
 ||122.201.25.95^
+||122.241.11.62^
 ||122.51.31.224^
 ||122.51.87.74^
-||123.10.70.63^
+||123.10.140.61^
 ||123.117.136.97^
+||123.129.7.76^
 ||123.13.33.187^
-||123.14.125.78^
-||123.14.228.254^
 ||123.143.141.75^
 ||123.147.97.0^
 ||123.15.75.26^
 ||123.159.79.203^
-||123.190.225.66^
 ||123.200.25.54^
 ||123.207.214.140^
 ||123.232.43.185^
 ||123.233.80.134^
+||123.234.164.153^
 ||123.235.221.199^
 ||123.249.20.250^
-||123.252.20.207^
 ||123.4.197.36^
 ||123.4.198.128^
-||123.5.178.135^
 ||123.57.153.206^
 ||123.57.30.209^
 ||123.57.51.183^
-||123.8.208.145^
+||123.8.51.207^
+||123.8.86.200^
 ||123.9.245.68^
 ||123.ywxww.net^
 ||124.123.123.15^
-||124.131.84.77^
+||124.135.144.72^
 ||124.220.22.82^
 ||124.221.177.217^
 ||124.222.104.163^
 ||124.222.75.144^
 ||124.223.105.161^
 ||124.223.164.97^
+||124.36.156.140^
 ||124.6.169.46^
 ||124.6.169.54^
 ||124.66.68.71^
 ||124.67.254.109^
 ||124.94.82.123^
 ||125.139.95.34^
+||125.253.125.72^
 ||125.41.209.122^
-||125.41.216.23^
 ||125.41.7.38^
-||125.43.244.81^
-||125.47.113.107^
+||125.41.73.116^
+||125.46.197.15^
+||125.47.35.142^
 ||126.23.203.236^
 ||129.0.120.134^
 ||129.152.20.82^
@@ -138406,6 +138524,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||130.12.209.153^
 ||130.185.193.208^
 ||130.254.45.7^
+||130.255.128.176^
 ||130.61.147.74^
 ||131.108.39.235^
 ||132.226.72.148^
@@ -138425,11 +138544,9 @@ gamcore.com##li.d-md-block > a[rel]
 ||139.224.67.151^
 ||139.59.105.251^
 ||139.9.143.101^
-||14-0-204-188.static.pccw-hkt.com^
 ||14.20.219.41^
 ||14.224.205.246^
 ||14.43.135.208^
-||14.43.213.194^
 ||140.238.229.80^
 ||140.255.227.0^
 ||141.11.154.61^
@@ -138451,21 +138568,24 @@ gamcore.com##li.d-md-block > a[rel]
 ||146.247.159.96^
 ||146.255.245.170^
 ||146.66.163.195^
+||147.90.182.21^
 ||148.113.205.94^
+||148.72.169.141^
 ||149.104.111.71^
 ||149.104.66.151^
 ||149.241.40.177^
 ||149.255.10.46^
 ||149.62.200.106^
-||150.107.205.29^
 ||150.129.202.193^
 ||150.129.202.197^
 ||150.158.25.244^
+||150.187.25.242^
 ||150.241.247.242^
 ||150.95.27.35^
 ||151.236.247.230^
 ||151.242.30.165^
 ||152.0.47.251^
+||152.230.111.46^
 ||152.32.240.167^
 ||152.42.178.130^
 ||153.152.44.153^
@@ -138473,17 +138593,19 @@ gamcore.com##li.d-md-block > a[rel]
 ||154.0.129.114^
 ||154.0.129.134^
 ||154.126.178.16^
+||154.126.184.240^
 ||154.126.186.56^
 ||154.126.186.59^
 ||154.205.145.179^
 ||154.217.234.59^
 ||154.219.116.232^
+||154.219.118.196^
+||154.242.1.109^
 ||154.73.64.24^
 ||154.8.201.166^
 ||154.8.235.121^
 ||154.83.85.63^
 ||154.84.212.18^
-||154.94.232.212^
 ||155.138.220.70^
 ||155.2.213.252^
 ||156.200.99.139^
@@ -138492,14 +138614,15 @@ gamcore.com##li.d-md-block > a[rel]
 ||156.246.93.156^
 ||157.10.63.251^
 ||157.185.170.200^
+||158.140.167.192^
 ||158.255.83.182^
 ||159.112.183.71^
 ||159.196.16.186^
 ||159.250.122.151^
+||16.5.7.221^
 ||160.119.71.11^
 ||160.119.71.27^
 ||160.176.192.162^
-||161.142.242.60^
 ||161.33.46.141^
 ||162.215.130.152^
 ||162.215.218.82^
@@ -138514,6 +138637,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||163.142.94.18^
 ||163.142.95.174^
 ||163.47.99.53^
+||163.52.135.63^
 ||164.160.41.10^
 ||164.163.210.178^
 ||164.90.210.228^
@@ -138531,8 +138655,10 @@ gamcore.com##li.d-md-block > a[rel]
 ||169.58.58.5^
 ||170.55.7.234^
 ||170.75.167.18^
+||170.84.133.234^
 ||1717.1000uc.com^
 ||172.245.209.249^
+||172.245.246.76^
 ||172.85.143.74^
 ||172.96.189.153^
 ||173.175.93.47^
@@ -138550,10 +138676,9 @@ gamcore.com##li.d-md-block > a[rel]
 ||175.149.199.3^
 ||175.162.249.76^
 ||175.165.197.193^
-||175.167.166.251^
+||175.165.219.27^
 ||175.173.113.208^
 ||175.178.126.48^
-||175.214.227.21^
 ||175.27.227.221^
 ||176.102.198.226^
 ||176.106.241.72^
@@ -138566,25 +138691,33 @@ gamcore.com##li.d-md-block > a[rel]
 ||176.221.111.222^
 ||176.222.224.91^
 ||176.74.101.161^
+||176.74.105.105^
+||176.74.105.128^
+||176.74.105.135^
 ||176.74.105.203^
 ||176.74.107.111^
 ||176.74.107.155^
-||176.74.71.214^
+||176.74.107.26^
+||176.74.69.111^
+||176.74.69.143^
+||176.74.71.119^
 ||176.74.71.221^
+||176.74.71.231^
+||176.74.71.238^
 ||176.74.71.28^
-||176.74.71.90^
+||176.74.75.83^
 ||176.74.83.132^
 ||176.74.88.161^
+||176.74.88.25^
 ||176.74.88.43^
+||176.74.93.192^
 ||177.22.88.133^
 ||177.247.15.185^
 ||177.36.250.30^
 ||177.66.87.185^
 ||177.75.49.11^
 ||178.131.56.21^
-||178.131.65.82^
 ||178.131.72.207^
-||178.131.95.168^
 ||178.151.143.2^
 ||178.151.163.54^
 ||178.151.34.26^
@@ -138599,17 +138732,18 @@ gamcore.com##li.d-md-block > a[rel]
 ||178.210.214.48^
 ||178.214.241.150^
 ||178.34.177.42^
-||178.34.177.78^
 ||178.48.13.117^
 ||178.61.160.6^
 ||178.83.75.235^
 ||179.189.254.54^
 ||179.214.0.18^
+||179.248.3.202.ll.sta.mana.pf^
 ||179.43.175.2^
 ||179.49.213.85^
 ||179.51.168.26^
 ||179.63.168.2^
 ||18.139.222.223^
+||180.116.253.188^
 ||180.149.198.22^
 ||180.165.28.32^
 ||180.191.34.236^
@@ -138618,7 +138752,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||180.76.153.78^
 ||180.92.225.138^
 ||180.93.116.146^
-||180.93.63.2^
 ||180.93.69.174^
 ||181.117.210.108^
 ||181.129.100.123^
@@ -138631,24 +138764,31 @@ gamcore.com##li.d-md-block > a[rel]
 ||181.193.62.225^
 ||181.199.179.14^
 ||181.205.74.178^
+||181.48.119.70^
 ||181.49.47.190^
 ||181.94.245.254^
 ||182.109.0.22^
+||182.112.28.136^
 ||182.113.32.250^
-||182.114.35.208^
+||182.113.6.77^
 ||182.116.112.18^
 ||182.116.112.188^
 ||182.116.114.147^
+||182.116.117.50^
+||182.117.27.44^
 ||182.117.69.141^
 ||182.117.90.62^
-||182.119.164.51^
 ||182.119.185.28^
 ||182.119.33.97^
+||182.120.13.58^
 ||182.120.36.167^
-||182.122.236.201^
+||182.121.184.103^
+||182.121.191.184^
+||182.123.194.87^
+||182.123.211.138^
+||182.124.183.10^
 ||182.126.183.243^
-||182.127.155.172^
-||182.127.178.28^
+||182.127.5.87^
 ||182.16.98.82^
 ||182.16.98.83^
 ||182.16.98.84^
@@ -138663,7 +138803,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||182.16.98.93^
 ||182.16.98.94^
 ||182.160.102.188^
-||182.160.116.52^
 ||182.163.114.232^
 ||182.234.145.4^
 ||182.235.148.10^
@@ -138673,6 +138812,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||182.73.129.30^
 ||182.92.99.95^
 ||182.93.83.124^
+||183.102.83.247^
 ||183.108.106.18^
 ||183.188.106.31^
 ||183.35.50.59^
@@ -138692,7 +138832,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||185.166.91.145^
 ||185.189.0.131^
 ||185.190.20.228^
-||185.191.89.108^
 ||185.191.89.120^
 ||185.191.89.122^
 ||185.20.19.72^
@@ -138714,13 +138853,14 @@ gamcore.com##li.d-md-block > a[rel]
 ||185.61.246.225^
 ||185.71.233.23^
 ||185.71.69.198^
-||185.82.165.26^
 ||185.99.135.134^
+||185.99.96.149^
 ||186.121.214.218^
 ||186.154.93.81^
 ||186.235.86.129^
 ||186.4.222.76^
 ||186.42.98.2^
+||186.82.13.153^
 ||186.87.82.140^
 ||187.142.20.38^
 ||187.247.242.34^
@@ -138732,6 +138872,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||188.134.8.43^
 ||188.147.175.138^
 ||188.150.237.238^
+||188.162.88.253^
 ||188.167.179.75^
 ||188.173.136.155^
 ||188.175.134.62^
@@ -138748,7 +138889,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||190.104.195.210^
 ||190.108.63.242^
 ||190.109.227.110^
-||190.109.240.45^
 ||190.109.240.69^
 ||190.113.124.155^
 ||190.117.240.144^
@@ -138762,9 +138902,9 @@ gamcore.com##li.d-md-block > a[rel]
 ||191.96.81.156^
 ||192.162.199.149^
 ||192.162.199.246^
+||192.162.199.249^
 ||192.176.50.190^
 ||192.227.210.190^
-||192.236.157.68^
 ||192.236.217.82^
 ||192.252.181.68^
 ||192.253.225.168^
@@ -138784,19 +138924,22 @@ gamcore.com##li.d-md-block > a[rel]
 ||193.32.204.47^
 ||193.90.12.80^
 ||194.163.160.105^
+||194.183.186.164^
 ||194.187.151.189^
 ||194.242.103.87^
 ||194.36.197.3^
 ||195.103.203.106^
 ||195.158.88.156^
+||195.178.110.200.sslip.io^
 ||195.19.9.239^
+||195.26.97.59^
 ||195.34.102.234^
 ||195.34.91.22^
 ||195.95.253.86^
-||196.189.104.106^
-||196.189.130.28^
-||196.190.0.118^
-||196.190.1.39^
+||196.189.132.118^
+||196.189.198.108^
+||196.189.198.153^
+||196.191.104.3^
 ||196.219.119.42^
 ||196.251.102.210^
 ||196.251.107.48^
@@ -138808,7 +138951,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||198.12.126.186^
 ||198.2.85.207^
 ||198.23.187.151^
-||198.44.178.17^
 ||198.91.87.184^
 ||199.16.59.198^
 ||199.168.184.115^
@@ -138816,6 +138958,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||1wvfp73huh.ufs.sh^
 ||2.136.203.189^
 ||2.136.63.232^
+||2.24.173.111^
 ||2.249.168.187^
 ||2.26.150.12^
 ||2.26.252.209^
@@ -138853,9 +138996,11 @@ gamcore.com##li.d-md-block > a[rel]
 ||202.175.181.210^
 ||202.3.248.178^
 ||202.3.248.179^
+||202.4.101.78^
 ||202.40.178.238^
 ||202.57.39.2^
 ||202.57.43.234^
+||202.62.41.165^
 ||202.69.40.164^
 ||202.74.75.181^
 ||202.78.201.3^
@@ -138864,7 +139009,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||203.115.101.20^
 ||203.121.236.145^
 ||203.177.28.149^
-||203.187.227.112^
 ||203.190.54.34^
 ||203.192.211.119^
 ||203.193.167.117^
@@ -138874,6 +139018,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||203.204.158.100^
 ||203.204.192.28^
 ||203.83.186.62^
+||203.99.180.141^
 ||205.185.114.150^
 ||205.185.121.21^
 ||206.187.193.83^
@@ -138883,22 +139028,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||209.162.229.229^
 ||209.250.2.244^
 ||210.16.163.207^
-||210.208.104.156^
-||210.208.106.68^
-||210.208.110.130^
-||210.208.110.147^
-||210.208.110.172^
-||210.208.110.20^
-||210.208.110.221^
-||210.208.110.42^
-||210.208.110.51^
-||210.208.111.100^
-||210.208.111.220^
-||210.208.111.234^
-||210.208.111.26^
-||210.208.111.36^
-||210.208.111.74^
-||210.208.116.107^
 ||210.4.75.41^
 ||211.186.82.229^
 ||211.194.20.7^
@@ -138914,11 +139043,11 @@ gamcore.com##li.d-md-block > a[rel]
 ||212.51.156.55^
 ||212.54.86.171^
 ||212.70.156.70^
-||212.73.75.82^
 ||212.73.75.84^
 ||212.93.103.10^
 ||212.98.186.8^
 ||213.109.234.217^
+||213.155.192.139^
 ||213.47.243.57^
 ||213.5.194.56^
 ||213.6.196.230^
@@ -138934,18 +139063,15 @@ gamcore.com##li.d-md-block > a[rel]
 ||216.201.80.197^
 ||216.244.249.191^
 ||216.247.213.147^
-||216.249.4.20^
 ||217.115.212.126^
 ||217.145.72.116^
 ||217.154.79.223^
 ||217.218.235.202^
 ||217.64.96.209^
-||217.92.214.15^
 ||218.155.74.6^
 ||218.200.94.63^
 ||218.28.150.74^
-||219.155.83.107^
-||219.155.88.174^
+||219.155.92.112^
 ||219.157.19.1^
 ||219.157.202.9^
 ||219.157.235.251^
@@ -138956,13 +139082,11 @@ gamcore.com##li.d-md-block > a[rel]
 ||220.198.113.20^
 ||220.198.115.24^
 ||220.198.115.97^
-||220.202.91.246^
 ||220.245.186.23^
 ||220.246.34.66^
 ||221.0.122.160^
 ||221.10.233.217^
 ||221.143.49.222^
-||221.15.185.204^
 ||221.15.191.188^
 ||221.15.200.162^
 ||221.15.22.67^
@@ -138973,27 +139097,27 @@ gamcore.com##li.d-md-block > a[rel]
 ||221.214.161.75^
 ||222.127.48.186^
 ||222.127.60.98^
+||222.127.63.144^
 ||222.127.68.115^
 ||222.132.251.130^
-||222.134.163.6^
 ||222.136.168.136^
 ||222.138.117.69^
+||222.140.182.96^
 ||222.140.235.117^
 ||222.141.103.68^
-||222.141.120.242^
 ||222.141.38.218^
+||222.142.209.178^
 ||222.154.246.166^
+||222.164.194.35.bc.googleusercontent.com^
 ||222.219.74.228^
 ||222.239.87.50^
 ||222.243.95.50^
 ||222.252.31.94^
 ||223.108.58.13^
-||223.221.64.35^
 ||223.82.83.143^
 ||22lp1.784bcct.life^
 ||23.132.164.13^
 ||23.140.244.57^
-||23.239.12.230^
 ||23.254.195.48^
 ||23.94.82.9^
 ||23.95.235.9^
@@ -139003,32 +139127,32 @@ gamcore.com##li.d-md-block > a[rel]
 ||27.14.215.22^
 ||27.15.130.107^
 ||27.159.154.179^
-||27.19.59.78^
+||27.194.150.159^
 ||27.194.175.162^
 ||27.204.195.215^
 ||27.205.71.146^
+||27.206.86.236^
 ||27.207.145.185^
 ||27.207.246.225^
 ||27.215.111.101^
-||27.215.138.255^
+||27.215.120.216^
+||27.215.120.242^
 ||27.215.139.50^
 ||27.215.178.124^
-||27.215.182.212^
+||27.215.210.220^
 ||27.219.46.233^
 ||27.37.100.17^
-||27.37.100.69^
 ||27.37.102.95^
 ||27.37.228.103^
 ||27.37.228.141^
+||27.37.228.76^
 ||27.44.144.147^
 ||27.44.145.107^
-||27.44.145.109^
 ||27.44.145.223^
 ||27.44.145.58^
 ||27.44.146.107^
 ||27.44.146.43^
 ||27.44.146.98^
-||27.44.147.68^
 ||27.8.182.113^
 ||2cfc0222.salamanderprocessing.pages.dev^
 ||2goelectricity.cloud^
@@ -139053,6 +139177,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||36.154.188.50^
 ||36.158.34.122^
 ||36.255.97.66^
+||36.64.184.26^
 ||36.64.210.218^
 ||36.66.139.36^
 ||36.66.151.7^
@@ -139063,6 +139188,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||36.88.180.115^
 ||36.88.6.203^
 ||36.89.21.251^
+||36.89.62.19^
 ||36.92.110.187^
 ||36.92.68.241^
 ||36.93.2.29^
@@ -139083,65 +139209,61 @@ gamcore.com##li.d-md-block > a[rel]
 ||37.34.230.9^
 ||37.57.33.51^
 ||38.137.249.60^
-||38.137.250.247^
 ||38.137.250.91^
 ||38.54.37.216^
 ||38.55.133.230^
-||38.87.116.168^
 ||38.9.96.215^
 ||39.100.33.142^
 ||39.105.223.127^
-||39.109.126.185^
 ||39.71.162.202^
 ||39.72.83.91^
-||39.79.139.243^
 ||39.81.181.170^
-||39.81.229.233^
 ||39.84.88.203^
-||39.96.74.139^
+||39.90.150.80^
+||39.96.78.162^
 ||39.97.243.176^
+||39.97.246.227^
 ||41.160.234.219^
 ||41.162.188.251^
 ||41.215.23.222^
 ||41.219.187.180^
 ||41.32.249.165^
-||41.38.56.232^
 ||41.77.74.90^
 ||41.78.75.186^
 ||41.87.80.123^
 ||42.176.125.207^
 ||42.177.122.14^
 ||42.178.171.20^
-||42.178.23.34^
 ||42.180.223.11^
 ||42.180.33.182^
 ||42.224.143.226^
 ||42.224.155.46^
 ||42.224.97.157^
 ||42.227.110.163^
-||42.227.184.134^
-||42.228.102.200^
+||42.227.178.92^
 ||42.230.19.140^
 ||42.230.32.8^
+||42.230.39.155^
 ||42.231.36.114^
+||42.231.72.247^
 ||42.231.93.56^
+||42.232.30.178^
 ||42.234.102.47^
+||42.234.142.44^
 ||42.234.234.142^
-||42.234.244.60^
+||42.234.97.250^
 ||42.237.63.163^
 ||42.238.134.55^
-||42.239.168.149^
-||42.239.169.47^
+||42.239.240.150^
+||42.52.201.229^
 ||42.53.122.130^
 ||42.54.201.52^
-||42.55.59.219^
 ||42.57.201.56^
-||42.58.215.104^
-||42.6.203.170^
 ||42.86.113.222^
 ||43.110.154.15^
 ||43.132.12.146^
 ||43.132.13.252^
+||43.138.224.194^
 ||43.139.226.160^
 ||43.153.118.75^
 ||43.161.243.73^
@@ -139156,7 +139278,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||43.255.216.26^
 ||44.208.147.17^
 ||45.115.254.68^
-||45.115.254.91^
 ||45.115.26.32^
 ||45.118.79.103^
 ||45.125.44.137^
@@ -139170,6 +139291,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||45.194.37.6^
 ||45.194.90.57^
 ||45.198.224.130^
+||45.198.224.75^
 ||45.2.25.243^
 ||45.225.135.18^
 ||45.227.253.132^
@@ -139184,14 +139306,13 @@ gamcore.com##li.d-md-block > a[rel]
 ||46.151.182.131^
 ||46.151.182.208^
 ||46.151.56.42^
-||46.163.181.104^
 ||46.163.184.136^
 ||46.171.144.226^
 ||46.175.139.20^
 ||46.19.140.50^
 ||46.197.172.33^
+||46.201.86.77^
 ||46.209.88.218^
-||46.218.75.240^
 ||46.231.35.22^
 ||46.236.65.106^
 ||46.236.65.175^
@@ -139199,7 +139320,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||46.236.65.7^
 ||46.250.54.75^
 ||46.52.164.170^
-||46.61.22.193^
 ||47.100.183.95^
 ||47.102.104.95^
 ||47.103.214.7^
@@ -139212,6 +139332,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||47.109.104.63^
 ||47.115.37.164^
 ||47.120.32.72^
+||47.120.34.30^
 ||47.121.138.211^
 ||47.121.184.138^
 ||47.123.2.19^
@@ -139229,6 +139350,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||47.245.89.183^
 ||47.245.99.183^
 ||47.49.114.179^
+||47.50.169.82^
 ||47.62.191.49^
 ||47.84.123.75^
 ||47.89.173.214^
@@ -139241,8 +139363,9 @@ gamcore.com##li.d-md-block > a[rel]
 ||49.233.199.138^
 ||49.234.39.80^
 ||49.235.158.141^
-||49.89.90.85^
 ||5.149.184.170^
+||5.202.101.153^
+||5.250.157.166^
 ||5.253.86.163^
 ||5.26.174.234^
 ||5.26.195.93^
@@ -139251,22 +139374,24 @@ gamcore.com##li.d-md-block > a[rel]
 ||50.43.160.231^
 ||50.65.169.30^
 ||51.255.46.245^
+||51.77.65.40^
 ||51.79.124.111^
 ||58.145.168.170^
 ||58.211.144.243^
 ||58.23.95.27^
-||58.255.41.167^
 ||58.49.210.250^
 ||58.87.89.59^
 ||58.98.230.152^
 ||59.110.9.189^
 ||59.180.133.138^
+||59.180.142.55^
 ||59.56.110.227^
 ||59.58.114.140^
+||59.96.141.201^
+||59.97.255.109^
 ||60.16.140.49^
 ||60.205.123.96^
 ||60.205.138.103^
-||60.209.132.203^
 ||60.22.23.50^
 ||60.22.87.70^
 ||60.3.133.135^
@@ -139277,14 +139402,14 @@ gamcore.com##li.d-md-block > a[rel]
 ||61.244.254.110^
 ||61.246.21.166^
 ||61.52.102.6^
-||61.52.147.156^
 ||61.52.157.106^
+||61.52.157.253^
 ||61.54.51.106^
+||61.77.101.38^
 ||61.92.220.176^
 ||62.162.113.34^
 ||62.162.141.194^
 ||62.197.62.195^
-||62.212.36.9^
 ||62.234.59.4^
 ||62.246.109.249^
 ||62.60.226.140^
@@ -139305,6 +139430,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||66.205.237.130^
 ||66.205.238.168^
 ||66.205.238.6^
+||66.212.173.225^
 ||66.71.242.67^
 ||66.71.242.68^
 ||66.71.242.69^
@@ -139313,12 +139439,10 @@ gamcore.com##li.d-md-block > a[rel]
 ||67.177.204.82^
 ||67.230.186.41^
 ||68.107.218.106^
-||68.110.47.231^
 ||68.148.10.182^
 ||68.224.70.241^
 ||69.169.99.158^
 ||69.48.143.20^
-||6ae7d77987027fb6113ab10c.imgix.net^
 ||6sim.vip^
 ||70.190.199.152^
 ||70.45.151.28^
@@ -139332,13 +139456,11 @@ gamcore.com##li.d-md-block > a[rel]
 ||75.119.134.80^
 ||75.144.208.234^
 ||76.173.113.167^
-||76.53.38.126^
 ||76.76.195.174^
 ||76.94.199.139^
 ||77.172.14.72^
 ||77.174.79.191^
 ||77.226.241.197^
-||77.229.135.0^
 ||77.237.29.219^
 ||77.238.209.82^
 ||77.53.2.116^
@@ -139350,7 +139472,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||78.111.82.210^
 ||78.139.112.74^
 ||78.25.123.5^
-||78.25.126.68^
+||78.25.143.77^
 ||78.26.180.129^
 ||78.26.81.99^
 ||78.36.11.185^
@@ -139363,7 +139485,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||79.0.5.138^
 ||79.1.229.42^
 ||79.162.206.82^
-||79.53.178.246^
 ||8.131.63.6^
 ||8.133.225.94^
 ||8.135.46.127^
@@ -139374,9 +139495,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||8.152.204.130^
 ||8.153.207.91^
 ||8.155.57.226^
-||8.159.140.23^
-||8.160.165.56^
-||8.160.189.25^
 ||8.163.15.89^
 ||8.166.135.58^
 ||8.210.131.228^
@@ -139398,7 +139516,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||80.249.6.118^
 ||80.28.228.106^
 ||80.87.102.161^
-||80.89.189.98^
 ||80.94.92.128^
 ||80.94.92.143^
 ||81.133.96.61^
@@ -139411,7 +139528,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||81.22.42.232^
 ||81.229.105.156^
 ||81.230.148.181^
-||81.26.83.155^
+||81.4.156.50^
 ||81.42.247.62^
 ||81.42.249.132^
 ||81.45.183.125^
@@ -139425,7 +139542,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||82.22.62.147^
 ||82.23.246.75^
 ||82.77.57.16^
-||82.96.151.84^
+||82.96.35.159^
 ||83.147.18.220^
 ||83.149.17.194^
 ||83.218.189.41^
@@ -139434,6 +139551,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||84.242.139.154^
 ||84.95.86.227^
 ||85.105.125.15^
+||85.121.148.131^
 ||85.130.160.219^
 ||85.140.44.96^
 ||85.15.114.111^
@@ -139442,7 +139560,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||85.192.179.207^
 ||85.239.147.42^
 ||85.72.39.196^
-||86.106.101.159^
 ||86.106.155.155^
 ||86.89.95.77^
 ||87.106.45.44^
@@ -139463,7 +139580,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||89.121.250.206^
 ||89.184.185.198^
 ||89.189.188.39^
-||89.21.194.13^
 ||89.216.100.166^
 ||89.216.107.99^
 ||89.228.12.82^
@@ -139481,6 +139597,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||90.228.239.131^
 ||90.231.80.3^
 ||90.8.83.87^
+||91.130.44.245^
 ||91.147.91.21^
 ||91.185.1.70^
 ||91.185.49.15^
@@ -139489,20 +139606,20 @@ gamcore.com##li.d-md-block > a[rel]
 ||91.203.89.146^
 ||91.204.154.197^
 ||91.215.61.181^
-||91.226.129.239^
 ||91.231.190.163^
 ||91.232.188.116^
 ||91.240.165.44^
-||91.247.124.188^
 ||91.92.188.72^
 ||91.92.82.180^
 ||92.118.39.62^
+||92.126.230.58^
 ||92.127.156.174^
 ||92.150.82.148^
 ||92.203.169.41^
 ||92.253.237.180^
 ||92.43.24.71^
 ||93.105.205.92.host.secureserver.net^
+||93.118.112.68^
 ||93.126.1.30^
 ||93.182.76.169^
 ||93.182.77.20^
@@ -139516,7 +139633,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||94.156.166.84^
 ||94.158.158.67^
 ||94.168.120.202^
-||94.19.130.58^
 ||94.203.254.14^
 ||94.244.113.217^
 ||94.251.5.51^
@@ -139529,23 +139645,25 @@ gamcore.com##li.d-md-block > a[rel]
 ||94.52.86.60^
 ||94.76.156.101^
 ||95.137.159.108^
+||95.137.159.249^
 ||95.137.159.9^
+||95.137.170.246^
+||95.137.175.198^
 ||95.137.182.244^
 ||95.137.182.55^
+||95.137.197.249^
 ||95.137.204.46^
 ||95.137.206.170^
 ||95.137.206.97^
 ||95.137.209.112^
-||95.137.209.132^
-||95.137.212.8^
 ||95.137.219.201^
 ||95.137.249.196^
 ||95.137.253.64^
 ||95.154.194.17^
 ||95.155.201.65^
 ||95.155.243.196^
-||95.158.175.214^
 ||95.170.113.242^
+||95.170.116.28^
 ||95.170.119.100^
 ||95.230.215.65^
 ||95.255.114.11^
@@ -139574,6 +139692,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||adnanrahim.co^
 ||aftelecom.com.br^
 ||aidlifempowerment.com^
+||aisizhushouaisl.oss-cn-hongkong.aliyuncs.com^
 ||alarmline.com.br^
 ||alaseeldates.com^
 ||alineeleuterio.com.br^
@@ -139589,6 +139708,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||ardguisser.com^
 ||areyouready.co.za^
 ||argon-client.com^
+||asd123456-1511914515.cos.ap-shanghai.myqcloud.com^
 ||astenterprises.com.pk^
 ||atasapka.com.tr^
 ||atomicplanets.cc^
@@ -139633,6 +139753,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||bundle.kpzip.com^
 ||bvmatqnam.com.vn^
 ||c0e5b87c.solaraweb-alj.pages.dev^
+||c2.reg3ork.bond^
 ||c3436037.salamanderprocessing.pages.dev^
 ||cambodiatouristservice.com^
 ||casapepepuertosherry.es^
@@ -139665,7 +139786,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||cl.ssouy.com^
 ||class1004.dothome.co.kr^
 ||cliffg.me^
-||cloudfare.agency^
 ||clubdetiroelpicarcho.com^
 ||cn.unionlever.com^
 ||compuserviceonline.com.br^
@@ -139730,6 +139850,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||download.pdf00.cn^
 ||download.pdf00.com^
 ||download.tg1101.com^
+||download2.huduntech.com^
 ||draft-loop.com^
 ||drgenov.com^
 ||dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com^
@@ -139738,6 +139859,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||dx.fixlow.shop^
 ||dx.kipifs.icu^
 ||dxx.fixlow.shop^
+||easy-chat-168.oss-cn-hongkong.aliyuncs.com^
 ||electri.billregulator.com^
 ||elisans.novayonetim.com^
 ||elwqelwqele.duckdns.org^
@@ -139754,14 +139876,17 @@ gamcore.com##li.d-md-block > a[rel]
 ||fakers.co.jp^
 ||fb6390d5.infinityindians.pages.dev^
 ||fd.v2downf.shop^
+||fdstat.vip^
 ||featherswallet.net^
 ||feedweave14.com^
 ||fern46.com^
 ||file.blackint3.com^
+||file.uhsea.com^
 ||filerit.com^
 ||files.kaiten.ru^
 ||files.trade4rex.com^
 ||firmamentclient.com^
+||firo.to^
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
 ||fluxtrion.info^
@@ -139787,10 +139912,10 @@ gamcore.com##li.d-md-block > a[rel]
 ||globalbank.us^
 ||goodlandfp.com^
 ||goto.stnts.com^
-||goxlr.live^
 ||greenf.alexion.rs^
 ||groverudder12.com^
 ||growthpoint.co.tz^
+||haiwnagsapp.com^
 ||hanasrmt.ca^
 ||happynewyearhehe.com^
 ||haven-post.com^
@@ -139829,7 +139954,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||itco.pe^
 ||itssprout.com^
 ||j-0-09g-9bh-h-ggf-1324992141.cos.ap-bangkok.myqcloud.com^
-||jawaratekno.com^
 ||jd-forever.com^
 ||jenniferloeffler.com^
 ||jessespridecharters.com^
@@ -139843,7 +139967,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||kishuu.pages.dev^
 ||kits.frog.tw^
 ||kittycraftplugins.net^
-||kizavum.shop^
 ||kkam.download^
 ||kommunal-vergabe.de^
 ||kral.shaderzone.org^
@@ -139861,8 +139984,8 @@ gamcore.com##li.d-md-block > a[rel]
 ||local-update.com^
 ||lomejordesalamanca.es^
 ||londonairportstransfer.co.uk^
-||longshotrecomp.com^
 ||luizmatoso.com.br^
+||lumacrea.com^
 ||luminouspower.com.pk^
 ||lvr-system.de^
 ||lvz-system.de^
@@ -139879,6 +140002,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||meteorclients.com^
 ||miner.pages.dev^
 ||mininews.kpzip.com^
+||missileperformance.hu^
 ||mitreart.com^
 ||mkconstructions.net^
 ||mm2027.oss-cn-hangzhou.aliyuncs.com^
@@ -139915,11 +140039,8 @@ gamcore.com##li.d-md-block > a[rel]
 ||old.bullydog.com^
 ||old.umcl.us^
 ||onfiltre.com.tr^
-||orgfeeds.co.zw^
 ||oringo-client.com^
-||oringoclient.online^
 ||oss.sky678.cc^
-||outline-willow.com^
 ||outpost.co.ke^
 ||oys0ro.static.otenet.gr^
 ||oz-courses.com^
@@ -139969,7 +140090,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||pvsa.gxfugy.cn^
 ||qiniuyunxz.yxflzs.com^
 ||qqwwaa.tos-cn-hongkong.volces.com^
-||quillchant14.com^
 ||raffcow4.beget.tech^
 ||ramirex.ro^
 ||razao.pt^
@@ -140001,9 +140121,11 @@ gamcore.com##li.d-md-block > a[rel]
 ||samiksha.com.sg^
 ||samrathalcabs.com^
 ||sanghyun.nfile.net^
+||saomaibt.com^
 ||satinmaple4.com^
 ||schemaleap1.com^
 ||scoala1gherla.ro^
+||scope68.com^
 ||screenconnect.pro^
 ||sec.dashabi.in^
 ||sec.xiaojiji.nl^
@@ -140016,7 +140138,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||sgivertise.xyz^
 ||sh.classera.com^
 ||shadowbot-dih.pages.dev^
-||shiny-morning-e2c1.firma2.workers.dev^
 ||shipminttracking.net^
 ||shqdown.ggzuhao.com^
 ||siedle-balkan.com^
@@ -140031,13 +140152,10 @@ gamcore.com##li.d-md-block > a[rel]
 ||skyblocker.st^
 ||skyblockextras.org^
 ||skyblockprofileviewer.com^
-||skyhanni.dev^
 ||skyhanni.me^
 ||skyhanni.st^
-||skyocean.lol^
 ||smartermail.host^
 ||soft.110route.com^
-||soft.wsyhn.com^
 ||softbank126023203236.bbtec.net^
 ||softdl.360tpcdn.com^
 ||softdl2.360tpcdn.com^
@@ -140050,11 +140168,12 @@ gamcore.com##li.d-md-block > a[rel]
 ||src1.minibai.com^
 ||srsorvete.com.br^
 ||stacysublett.com^
+||star.zcnet.net^
 ||starcountry.net^
 ||static.3001.net^
 ||static.filecr.com^
 ||static.ilclock.com^
-||static.youdm.cn^
+||static.topxgun.com^
 ||static.zongheng.com^
 ||stdown.dinju.com^
 ||stellaspicy.org^
@@ -140069,7 +140188,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||swiftfusion.tech^
 ||swiftonyx16.com^
 ||synergyconsulting.us^
-||taizi.fdstat.vip^
 ||tanscarattorneys.co.tz^
 ||tapestryoftruth.com^
 ||tartaklegnica.pl^
@@ -140118,6 +140236,7 @@ gamcore.com##li.d-md-block > a[rel]
 ||vaibhavtripathi.in^
 ||vergabe-zentral.de^
 ||veryboys.com^
+||viabogados.com^
 ||videoavarii17-sbs.pages.dev^
 ||vine-linen.com^
 ||visam.info^

@@ -5,11 +5,11 @@
 ! ---- source: EasyPrivacy (https://easylist.to/easylist/easyprivacy.txt) ----
 
 [Adblock Plus 1.1]
-! Version: 202612051642
+! Version: 202612060126
 ! Title: EasyPrivacy
-! Last modified: 05 Dec 2026 16:42 UTC
+! Last modified: 06 Dec 2026 01:26 UTC
 ! Expires: 4 days (update frequency)
-! Commit: c91cfaa1d4bdaf236d8139121b300b572ec3bc70
+! Commit: 69124906426b79e1e1bde633d5e812e74a8fc030
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -1011,6 +1011,7 @@
 /fbpixel.js
 /fcp/v1/i
 /fdmg-tag-manager/tags.js
+/fdn/bootstrap/|$script
 /fe_logger?
 /feature/metrics$xmlhttprequest
 /federated-analytics.all.min.js
@@ -7375,6 +7376,7 @@ omni.soundestlink.com$image
 ||cosplaygalaxy.com^
 ||costumeoffers.com^
 ||costwinner.com^
+||countercommon.com^
 ||couponbright.com^
 ||couponrail.com^
 ||courageousbaby.com^
@@ -7455,6 +7457,7 @@ omni.soundestlink.com$image
 ||darngavel.com^
 ||dashingdrop.com^
 ||dataconsumed.com^
+||datagrapes.com^
 ||datapickles.com^
 ||datastoried.com^
 ||daybreaklights.com^
@@ -60548,8 +60551,8 @@ evropa2.cz##+js(set-local-storage-item, /cnc_alien_invasion_code|pixelsLastFired
 ||ck.jp.ap.valuecommerce.com/servlet/referral?*&vc_url=$doc,urlskip=?vc_url
 ||hb.afl.rakuten.co.jp/hgc/*/?pc=$doc,urlskip=?pc
 !
-||dlaf.jp/home/dlaf/=/aid/*/url/$urlskip=/\/url\/(http.+)/ -uricomponent
-erogamescape.org,erogamescape.dyndns.org##+js(href-sanitizer, a[href^="https://dlaf.jp/home/dlaf/=/aid/"][href*="/url/http"], /\/url\/(http.+)/ -uricomponent)
+||dlaf.jp/*/url/http*$urlskip=/\/url\/(http.+)/ -uricomponent
+erogamescape.org,erogamescape.dyndns.org##+js(href-sanitizer, a[href^="https://dlaf.jp/"][href*="/url/http"], /\/url\/(http.+)/ -uricomponent)
 
 ! https://pagalfree.com/
 ||spexjs.com^
@@ -61197,8 +61200,7 @@ fcportables.com,filecatchers.com##+js(rmnt, script, /'\\x|\^0X/)
 !#endif
 
 ! merkur.de snowplow tracking
-||merkur.de/fdn/bootstrap/$script,1p
-||merkur.de/bi/doop/
+/fdn/bootstrap/|$script
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35649
 ||nuvorel.top/__sr_live/beat
