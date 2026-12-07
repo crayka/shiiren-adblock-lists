@@ -5,11 +5,11 @@
 ! ---- source: EasyPrivacy (https://easylist.to/easylist/easyprivacy.txt) ----
 
 [Adblock Plus 1.1]
-! Version: 202612062229
+! Version: 202612070621
 ! Title: EasyPrivacy
-! Last modified: 06 Dec 2026 22:29 UTC
+! Last modified: 07 Dec 2026 06:21 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 90dc3cfa4a9f9c565e293b75cb530efd561c8971
+! Commit: acd5db586f51b7b1b9de7f55219d737e67046c82
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7594,6 +7594,7 @@ omni.soundestlink.com$image
 ||effulgenttempest.com^
 ||eggexperts.com^
 ||eggrecipe.com^
+||eightcolor.com^
 ||eightgreens.com^
 ||eighthlayer.net^
 ||elasticchange.com^
@@ -13602,6 +13603,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||terabox.fun/api/getsyscfg?*web_share_ads_adsterra_config
 ||terrific.live/shopify-analytics-sdk.min.js
 ||test.takedwn.ws^
+||tgalileo.com/collect
 ||th.bing.com/th/*&riu=$image,third-party
 ||the-group.net/aether/
 ||themesltd.com/online-users-counter/$third-party
