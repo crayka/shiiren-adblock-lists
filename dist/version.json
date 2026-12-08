@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-07T21:28:44.185Z",
+  "generatedAt": "2026-12-08T10:05:31.664Z",
   "catalogUrl": "https://raw.githubusercontent.com/brave/adblock-resources/master/filter_lists/list_catalog.json",
   "lists": [
     {
       "uuid": "default",
       "title": "Brave Default Adblock Filters",
       "file": "default.txt",
-      "sha256": "cb7c23d77cc19f75d59849a8c0ec79c049db456f2945b5a511b0ce1bbca3adaa",
-      "bytes": 5434200,
+      "sha256": "6dbf4db8640d5397e2d876ebd3010db993c9c5a3a55a53dfbae9ff39f99a9181",
+      "bytes": 5437670,
       "sourceCount": 22
     },
     {
       "uuid": "4D715457-307C-4383-8873-73A2FD263F71",
       "title": "Brave Default Privacy Filters",
       "file": "brave-default-privacy-filters.txt",
-      "sha256": "2a46d64b2638bcde674f239c57fde48f7a3111be23320e23ff4b4d2328627301",
-      "bytes": 1714131,
+      "sha256": "bc214f518cb94a306f94929bc57ce93afe9ea0625212c710e900ad237b2f8dc6",
+      "bytes": 1714297,
       "sourceCount": 2
     },
     {
@@ -38,8 +38,8 @@
       "uuid": "AC023D22-AE88-4060-A978-4FEEEC4221693",
       "title": "Cookie notice blocker",
       "file": "cookie-notice-blocker.txt",
-      "sha256": "0a1e7c56769e1388653dd5d24cb62cec6c05a694c7b7dcef8cf3c254080c71b1",
-      "bytes": 1625415,
+      "sha256": "3f40dadc6e10b54df0b6162d6be9e6ed7e89350ce3c9f1846f1c5c592310318a",
+      "bytes": 1625961,
       "sourceCount": 3
     },
     {
@@ -77,7 +77,7 @@
   ],
   "resources": {
     "file": "resources.json",
-    "sha256": "2c5b4d9403b509cb4bae8f845b754764a385393236aaf9f0965541119466eaf7",
-    "bytes": 1208100
+    "sha256": "47d6f459078556a7b4e2ba80b87f096938f14a303a50501c590ab166e4eca216",
+    "bytes": 1553996
   }
 }
