@@ -5,11 +5,11 @@
 ! ---- source: EasyPrivacy (https://easylist.to/easylist/easyprivacy.txt) ----
 
 [Adblock Plus 1.1]
-! Version: 202612120506
+! Version: 202612122332
 ! Title: EasyPrivacy
-! Last modified: 12 Dec 2026 05:06 UTC
+! Last modified: 12 Dec 2026 23:32 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 25930174f44f97ea92a8fdd81158c2d1582175b7
+! Commit: 41b6872b46499964cfa78515648ae6c5fec4a000
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7670,6 +7670,7 @@ omni.soundestlink.com$image
 ||exhibitsneeze.com^
 ||exitblocked.com^
 ||expansioneggnog.com^
+||expertfang.com^
 ||exportdialog.com^
 ||extracover.net^
 ||extractobservation.com^
@@ -7805,6 +7806,7 @@ omni.soundestlink.com$image
 ||foodczar.com^
 ||foodfunfestivals.com^
 ||footballmedal.com^
+||fopkit.com^
 ||forecasttiger.com^
 ||foretellfifth.com^
 ||forevergears.com^
@@ -8722,6 +8724,7 @@ omni.soundestlink.com$image
 ||pulsatingmeadow.com^
 ||pumpedpancake.com^
 ||pumpedpurpose.com^
+||punabuse.com^
 ||puncherr.com^
 ||punyplant.com^
 ||puppetcorp.com^
@@ -8731,6 +8734,7 @@ omni.soundestlink.com$image
 ||pursuitwomen.com^
 ||q20jqurls0y7gk8.info^
 ||quadquality.com^
+||quantifygolf.com^
 ||quantumlagoon.com^
 ||quantumshine.com^
 ||queenjam.com^
@@ -8905,6 +8909,7 @@ omni.soundestlink.com$image
 ||saffronrefuge.com^
 ||sagemosaicart.com^
 ||sagetrack.net^
+||saintlytones.com^
 ||saladbarrel.com^
 ||saladfuel.com^
 ||salmonfin.com^
@@ -56232,6 +56237,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||majikichi.com/js/tracking.js
 ||mangaraw.to/api/v1/view/
 ||masutabe.info/js/access.js
+||matomeantena.com^$ping
 ||mayla.jp/TRACKING/
 ||mbp-japan.com/js/pv.js
 ||measure.ameblo.jp^
@@ -61271,9 +61277,6 @@ fcportables.com,filecatchers.com##+js(rmnt, script, /\\x|0X|0x|void function/)
 !#if ext_devbuild
 ||optimizely.com/js/$script,redirect=optimizely.js
 !#endif
-
-! merkur.de snowplow tracking
-/fdn/bootstrap/|$script
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35649
 ||nuvorel.top/__sr_live/beat
