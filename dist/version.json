@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-11T09:59:33.024Z",
+  "generatedAt": "2026-12-12T05:19:04.276Z",
   "catalogUrl": "https://raw.githubusercontent.com/brave/adblock-resources/master/filter_lists/list_catalog.json",
   "lists": [
     {
       "uuid": "default",
       "title": "Brave Default Adblock Filters",
       "file": "default.txt",
-      "sha256": "cf3d8ba146c2f0c457ecba716e67ef9805dbe515f7dedfd8017d74287f7d9991",
-      "bytes": 5464125,
+      "sha256": "2b8c83cfdace2d57065682c72ffe30c21c97b947a150e1e3d68329696ff0229d",
+      "bytes": 5474306,
       "sourceCount": 22
     },
     {
       "uuid": "4D715457-307C-4383-8873-73A2FD263F71",
       "title": "Brave Default Privacy Filters",
       "file": "brave-default-privacy-filters.txt",
-      "sha256": "1ae875237ec725316e03898b1d1c11a77d14c7b532dcd8ea5b0609161b855771",
-      "bytes": 1715515,
+      "sha256": "3655e90d7631bf9b9d287982d00017ea88204226e90d12dd5e49df290408e2f5",
+      "bytes": 1715803,
       "sourceCount": 2
     },
     {
@@ -38,16 +38,16 @@
       "uuid": "AC023D22-AE88-4060-A978-4FEEEC4221693",
       "title": "Cookie notice blocker",
       "file": "cookie-notice-blocker.txt",
-      "sha256": "1054f93a060a218970a9988878f9f8fff5c2d2aa7e6be3a82c5f40ec69f90197",
-      "bytes": 1626154,
+      "sha256": "7319f4a12ae6709bfd0bb22c10801fc5524cb74b70c890fed492d6c53ccb38eb",
+      "bytes": 1624357,
       "sourceCount": 3
     },
     {
       "uuid": "86D0622A-FD1C-44F9-B896-7AC87148A080",
       "title": "Cookie notice supplemental resources",
       "file": "cookie-notice-supplemental-resources.txt",
-      "sha256": "56680b0432e134b652476dcd3889a0777c2744fa7bcd375a9d6dce061fa2111c",
-      "bytes": 4177,
+      "sha256": "e58979cb98fbe5e91df6eca96c49e384449247238ff3dfd0a7d8ab0c0562c79b",
+      "bytes": 21513,
       "sourceCount": 1
     },
     {
@@ -62,8 +62,8 @@
       "uuid": "2F3DCE16-A19A-493C-A88F-2E110FBD37D6",
       "title": "Mobile app promo blocker",
       "file": "mobile-app-promo-blocker.txt",
-      "sha256": "a0919013a96a043fa9719bda164eeeed0709027d085c0bbae0e0b7c3d4b4f519",
-      "bytes": 51737,
+      "sha256": "346496aadcf2f480606a38666c9568715c01c6808d0ebdd9eed6e8da50e3a5a8",
+      "bytes": 51788,
       "sourceCount": 1
     },
     {
@@ -77,7 +77,7 @@
   ],
   "resources": {
     "file": "resources.json",
-    "sha256": "e5bfb2163dafc17038756c586b6f2a5ed8dc436016dcbcc9cdd67b38d272068e",
-    "bytes": 1800487
+    "sha256": "5adcf7df0800aea778be81cb23d3c3bd0323c5f95d33c6d2f278ba992ef250e2",
+    "bytes": 1892543
   }
 }
