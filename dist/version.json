@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-17T04:55:52.108Z",
+  "generatedAt": "2026-12-17T14:54:37.190Z",
   "catalogUrl": "https://raw.githubusercontent.com/brave/adblock-resources/master/filter_lists/list_catalog.json",
   "lists": [
     {
       "uuid": "default",
       "title": "Brave Default Adblock Filters",
       "file": "default.txt",
-      "sha256": "b5e7c3ea5aff157f3d09dd7a243eb6b07e0e2dd4c454530771a07850ddec8b12",
-      "bytes": 5467736,
+      "sha256": "615aaa73eba7deb7ea118a258e0a2b0aa6e582214a04710357f2b16ce68a4a11",
+      "bytes": 5471739,
       "sourceCount": 22
     },
     {
       "uuid": "4D715457-307C-4383-8873-73A2FD263F71",
       "title": "Brave Default Privacy Filters",
       "file": "brave-default-privacy-filters.txt",
-      "sha256": "3254c910eaeddc7a942825f6764c899cd0b7ac72363deed0cba4d0379d66f416",
-      "bytes": 1716765,
+      "sha256": "2acd508a8ca14eae09eefb9ea184bbc2a887c967321762f70f8d53fb25e4247a",
+      "bytes": 1717101,
       "sourceCount": 2
     },
     {
@@ -38,16 +38,16 @@
       "uuid": "AC023D22-AE88-4060-A978-4FEEEC4221693",
       "title": "Cookie notice blocker",
       "file": "cookie-notice-blocker.txt",
-      "sha256": "39e2198cd0f531feea0e962c95988bde4c42ee20eac049b3332395706750b7fb",
-      "bytes": 1625891,
+      "sha256": "df92dd28395868ba5d5c310b383d509ed92f6e9b114d247a22ea60a0fed462ad",
+      "bytes": 1626086,
       "sourceCount": 3
     },
     {
       "uuid": "86D0622A-FD1C-44F9-B896-7AC87148A080",
       "title": "Cookie notice supplemental resources",
       "file": "cookie-notice-supplemental-resources.txt",
-      "sha256": "022efa91fc8b6aa3864d38c6732ba6ff6ca388d80ae24914b9b5ccb52320a224",
-      "bytes": 23799,
+      "sha256": "d6502ab22d2243d3beb0c2a6a8c956bbc684f6fc53c6ca38b678d9764ef999c4",
+      "bytes": 24471,
       "sourceCount": 1
     },
     {
@@ -77,7 +77,7 @@
   ],
   "resources": {
     "file": "resources.json",
-    "sha256": "61ffcb71707dc2259dcf1f07014d87151e27610e48e331c9bbcb8ab11de9a669",
-    "bytes": 2757493
+    "sha256": "84411aba14812b75823e236521920d1280fccc0bc0f7e50daf592d3e78cfe4d1",
+    "bytes": 2759677
   }
 }
