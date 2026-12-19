@@ -5,11 +5,11 @@
 ! ---- source: EasyPrivacy (https://easylist.to/easylist/easyprivacy.txt) ----
 
 [Adblock Plus 1.1]
-! Version: 202612190403
+! Version: 202612191344
 ! Title: EasyPrivacy
-! Last modified: 19 Dec 2026 04:03 UTC
+! Last modified: 19 Dec 2026 13:44 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 676b056d4f2ef58357c37a0b22653db79abcd644
+! Commit: 5cb68af3bc7490ee83d9a75390a93da8d9835428
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -479,6 +479,7 @@
 /awpys.log
 /awstats.js
 /awstats_misc_tracker
+/ayAnalytics.js
 /azion-pulse.js
 /aztracker.js
 /azzas-tracker-web@
